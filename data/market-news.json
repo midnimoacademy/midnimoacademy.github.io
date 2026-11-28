@@ -1,13 +1,29 @@
 {
-  "updated_at": "2026-11-28T17:37:56.592517+00:00",
+  "updated_at": "2026-11-28T23:44:40.570065+00:00",
   "items": [
+    {
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-11-28T19:06:11+00:00",
+      "title_so": "Bangiga dhexe ee Latvia wuxuu dib u riixayaa qorshayaasha kaydka bitcoin, wuxuu si taxadar leh u qaadaa calaamadaynta"
+    },
+    {
+      "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+      "url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-11-28T18:01:02+00:00",
+      "title_so": "Isticmaalka AI aad ayuu u kordhayaa Laakin Kharashaadka ayaa istaagay. Waa kan waxa ay ka dhigan tahay"
+    },
     {
       "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
       "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-11-28T17:01:02+00:00",
-      "title_so": null
+      "title_so": "Bank of Japan wuxuu sahaminayaa Keenista Stablecoins iyo Lacagta Tokenized ee Bangiyada Dhaqanka"
     },
     {
       "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
@@ -15,7 +31,7 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-11-28T16:01:54+00:00",
-      "title_so": null
+      "title_so": "Tether waxay ku dartay $ 10 milyan ee saamiyada Bitdeer ka dib markii ay haysay hoos u dhac 87%."
     },
     {
       "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
@@ -23,7 +39,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-11-28T14:01:02+00:00",
-      "title_so": null
+      "title_so": "Ruushka wuxuu u rogayaa xamaamyada diyaaradaha aan duuliyaha lahayn ee Cyborg - oo hadda waad shaqaaleysiin kartaa iyaga"
     },
     {
       "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
@@ -31,7 +47,7 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-11-28T14:00:00+00:00",
-      "title_so": null
+      "title_so": "Bybit's $1.4 bilyan jabsiga dhimashada ka dib waa diyaar. Ma heli doontid inaad aragto."
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -47,7 +63,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-11-28T13:28:00+00:00",
-      "title_so": null
+      "title_so": "Justin Sun wuxuu ku baaqayaa in la tirtiro calaamada WWFI ee qoyska Trump ku xidhan"
     },
     {
       "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
@@ -55,7 +71,7 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-11-28T13:02:18+00:00",
-      "title_so": null
+      "title_so": "Seeraar oo aan bixin: Suuqa orso wuxuu leeyahay ruug cadaa hanti dhijitaal ah oo su'aal ka keenaya qiimaha BTC"
     },
     {
       "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
@@ -63,7 +79,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-11-28T10:31:00+00:00",
-      "title_so": null
+      "title_so": "ASEAN+3 waxay ogolaatay hindise lagu sahaminayo iskaashiga lacag bixinta crypto"
     },
     {
       "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
@@ -71,7 +87,7 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-11-28T09:32:51+00:00",
-      "title_so": null
+      "title_so": "Calaamadda crypto-ku-xiran ee Trump-ku-xiran ee WMFI waxay hoos u dhacaysaa 50% si ay u diiwaangeliso hoos u dhaca"
     },
     {
       "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
@@ -79,7 +95,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-11-28T07:43:00+00:00",
-      "title_so": null
+      "title_so": "Qorshayaasha Binance ee xarunta Aasiya ee Bhutan, waxay helaysaa oggolaan horudhac ah"
     },
     {
       "title": "OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims",
@@ -87,7 +103,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-11-27T21:46:03+00:00",
-      "title_so": null
+      "title_so": "OpenAI waxay u rogtaa miisaska Apple iyada oo wadata sheegashooyin xatooyo qarsoodi ah oo ganacsi u gaar ah"
     },
     {
       "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
@@ -95,7 +111,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-11-27T21:15:29+00:00",
-      "title_so": null
+      "title_so": "Franklin Templeton wuxuu boos ka siinayaa HYPE ee crypto index ETF"
     },
     {
       "title": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
@@ -103,7 +119,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-11-27T20:46:02+00:00",
-      "title_so": null
+      "title_so": "AI ma jabin kartaa Bitcoin? Weli ma aha, Shirkadda Cilmi-baadhista ee K33 ayaa leh"
     },
     {
       "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
@@ -111,7 +127,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-11-27T19:46:02+00:00",
-      "title_so": null
+      "title_so": "4 Shaxannada Bitcoin ee cabsida leh ee soo jeedinaya Suuqa Bear-ka inuu ka duwan yahay"
     },
     {
       "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
@@ -119,7 +135,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-11-27T19:23:00+00:00",
-      "title_so": null
+      "title_so": "Nibiriyada Bitcoin waxay ku ururaan BTC inkastoo barkin faa'iidada ay sii yaraanayaan"
     },
     {
       "title": "$7 Billion in Bitcoin Options Just Expired: Here’s What It Means",
@@ -127,7 +143,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-11-27T18:16:03+00:00",
-      "title_so": null
+      "title_so": "$7 Billion ee Dookhyada Seeraar hadda wuu dhacay: Waa tan waxa ay ka dhigan tahay"
     },
     {
       "title": "Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data",
@@ -135,7 +151,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-11-27T17:43:29+00:00",
-      "title_so": null
+      "title_so": "Hackers-ku waxay garaaceen Nidaamka Daruuraha ee Ciidanka Cirka ee Maraykanka ee socodsiinaya xogta difaaca hawada iyo qalabka"
     },
     {
       "title": "China sets March 2027 rollout for blockchain identity regulations",
@@ -143,7 +159,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-11-27T17:37:23+00:00",
-      "title_so": null
+      "title_so": "Shiinaha ayaa dejinaya Maarso 2027 soo saarista xeerarka aqoonsiga blockchain"
     },
     {
       "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake",
@@ -151,23 +167,21 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-11-27T17:09:30+00:00",
-      "title_so": null
+      "title_so": "Chips-yada Blackwell ee Nvidia ayaa ku soo qulqulaya Shiinaha iyadoo Trump uu sabbeynayo saamiga dowladda"
     },
     {
       "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
       "url": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-11-27T16:48:51+00:00",
-      "title_so": null
+      "published": "2026-11-27T16:48:51+00:00"
     },
     {
       "title": "AI-Powered GTA 6 PC Ports Now Have Multiplayer as Modders Unlock 30 and 60 FPS",
       "url": "https://decrypt.co/384138/ai-powered-gta-6-pc-ports-now-have-multiplayer-as-modders-unlock-30-and-60-fps",
       "source": "Decrypt",
       "category": "Crypto",
-      "published": "2026-11-27T16:21:40+00:00",
-      "title_so": null
+      "published": "2026-11-27T16:21:40+00:00"
     },
     {
       "title": "What was Coinbase worth while Nasdaq was closed?",
@@ -533,22 +547,6 @@
       "category": "Crypto",
       "published": "2026-11-26T16:50:23+00:00",
       "title_so": "Sahayda hurdada ee Bitcoin ayaa kor u kacda, habdhaqan la arkay intii lagu jiray marxaladihii hore ee hoos u dhaca suuqa"
-    },
-    {
-      "title": "Spain Lets Its Financial Intelligence Unit Freeze Crypto Accounts Without a Court Order",
-      "url": "https://decrypt.co/384063/spain-lets-its-financial-intelligence-unit-freeze-crypto-accounts-without-a-court-order",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-11-26T16:43:02+00:00",
-      "title_so": "Spain waxay u ogolaataa qaybteeda sirdoonka maaliyadeed inay xayirto xisaabaadka Crypto amar maxkamadeed la'aan"
-    },
-    {
-      "title": "Crypto for Advisors: Four questions to ask before trusting a crypto exchange",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/11/26/crypto-for-advisors-four-questions-to-ask-before-trusting-a-crypto-exchange",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-11-26T15:42:43+00:00",
-      "title_so": "Crypto loogu talagalay La-taliyayaasha: Afar su'aalood oo la weydiiyo ka hor inta aan la aamini karin sarrifka crypto"
     }
   ]
 }
