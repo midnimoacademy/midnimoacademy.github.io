@@ -1,13 +1,61 @@
 {
-  "updated_at": "2026-11-29T17:57:11.835427+00:00",
+  "updated_at": "2026-11-30T00:25:54.374075+00:00",
   "items": [
+    {
+      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-11-30T00:02:13+00:00",
+      "title_so": "Ardayda ka soo qalin jabisay asalkooda saboolka ah waxay ku kasbadaan kumanyaal wax ka yar shaqooyinkooda, ayay tidhi tankiya"
+    },
+    {
+      "title": "What's a tax code? And why you should check yours",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-11-30T00:01:31+00:00",
+      "title_so": "Waa maxay code cashuureed? Iyo sababta aad u hubiso kaaga"
+    },
+    {
+      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+      "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-11-29T23:10:47+00:00",
+      "title_so": "Warbixinta horumarka daaqsinka ee Anthropic, K-qaabeeya soo kabashada crypto: Hodler's Digest"
+    },
+    {
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-11-29T22:37:00+00:00",
+      "title_so": "Tiirarka loo yaqaan 'crypto pivot' ee Russia ayaa muujinaya shaqada cunaqabataynta iyadoo shabakadaha baxsadka ahi ay horumarayaan, Latvia FIU ayaa tiri"
+    },
+    {
+      "title": "Prediction market court moves will take some time: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-11-29T22:22:44+00:00",
+      "title_so": "Dhaqdhaqaaqyada suuqa ee saadaalinta waxay qaadan doonaan wakhti: Gobolka Crypto"
+    },
+    {
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-11-29T18:27:05+00:00",
+      "title_so": "Cryptographers sare waxay sameeyaan koox dib u eegis iyadoo xanta ay ku wareegayso horumarka AI ee sirta"
+    },
     {
       "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
       "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-11-29T17:01:02+00:00",
-      "title_so": null
+      "title_so": "Bitcoin ETFs waxay burburisaa Diiwaanka Bixinta Bilaha ah ee Bixinta $5.5 Bilyan ee Noofambar"
     },
     {
       "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
@@ -15,7 +63,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-11-29T16:01:02+00:00",
-      "title_so": null
+      "title_so": "Waa maxay Qwen? Hagaha Alibaba's AI Model Qoyska"
     },
     {
       "title": "Why solo dining is a rising self-care trend",
@@ -23,7 +71,7 @@
       "source": "BBC Business",
       "category": "Economy",
       "published": "2026-11-29T14:37:52+00:00",
-      "title_so": null
+      "title_so": "Waa maxay sababta cunno-cunista kaligeed ay u tahay is-daryeelka kor u kaca"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -39,7 +87,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-11-29T13:18:00+00:00",
-      "title_so": null
+      "title_so": "Dukaamada ATM-yada ee loo yaqaan 'Crypto ATMs' ayaa wajahaya kama dambaysta Janaayo ee Massachusetts: Warbixin"
     },
     {
       "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
@@ -47,7 +95,7 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-11-29T12:43:57+00:00",
-      "title_so": null
+      "title_so": "Aasaasihii Binance CZ wuxuu qarxiyay 'si been abuur ah' Netflix FTX show 'The Altruists'"
     },
     {
       "title": "AI agents can already move money — who is accountable when they get it wrong?",
@@ -55,7 +103,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-11-29T11:30:00+00:00",
-      "title_so": null
+      "title_so": "Wakiilada AI mar horeba way dhaqaajin karaan lacag - yaa la xisaabtamaya marka ay khalad galaan?"
     },
     {
       "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
@@ -63,7 +111,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-11-29T10:38:00+00:00",
-      "title_so": null
+      "title_so": "Dheriga Lacagta IBS waxay ka faa'iidaysataa $5.71M USDT ee BNB Chain"
     },
     {
       "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
@@ -71,7 +119,7 @@
       "source": "BBC Business",
       "category": "Economy",
       "published": "2026-11-29T08:54:20+00:00",
-      "title_so": null
+      "title_so": "Jiilaalka adag ee Yurub wuxuu kicin karaa qiimaha tamarta 'xitaa sare', madaxa wakaaladda ayaa ka digay"
     },
     {
       "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
@@ -79,7 +127,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-11-29T07:55:00+00:00",
-      "title_so": null
+      "title_so": "Musk wuxuu sheegay in Google ay xiisaynayso inay SpaceX ka kireysato awood xisaabeed badan"
     },
     {
       "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
@@ -170,6 +218,14 @@
       "title_so": "Qorshayaasha Binance ee xarunta Aasiya ee Bhutan, waxay helaysaa oggolaan horudhac ah"
     },
     {
+      "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-11-28T01:12:28+00:00",
+      "title_so": "'Ma garanayo waxa aan samayn lahaa la'aanteed': Maxay dadka wax u iibsanaya iyo shaqaaluhu uga baqayaan inay lumiyaan Poundland"
+    },
+    {
       "title": "OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims",
       "url": "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
       "source": "Decrypt",
@@ -247,7 +303,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-11-27T16:48:51+00:00",
-      "title_so": null
+      "title_so": "Qiimaha Bitcoin wuxuu hoos uga dhacayaa $59K iyadoo Anthropic uu ku biirayo dib u soo celinta saamiyada tignoolajiyada"
     },
     {
       "title": "AI-Powered GTA 6 PC Ports Now Have Multiplayer as Modders Unlock 30 and 60 FPS",
@@ -255,7 +311,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-11-27T16:21:40+00:00",
-      "title_so": null
+      "title_so": "AI-Powered GTA 6 PC Ports Hadda waxay leeyihiin Ciyaartoy badan sida Modders Furan 30 iyo 60 FPS"
     },
     {
       "title": "What was Coinbase worth while Nasdaq was closed?",
@@ -263,7 +319,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-11-27T14:40:54+00:00",
-      "title_so": null
+      "title_so": "Maxay ahayd Coinbase qiimihiisu markii Nasdaq la xidhay?"
     },
     {
       "title": "What's on the Ethereum Roadmap: Glamsterdam, Hegotá and Beyond",
@@ -271,39 +327,35 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-11-27T13:50:04+00:00",
-      "title_so": null
+      "title_so": "Maxaa ku jira Khariidadda Waddada Ethereum: Glamsterdam, Hegotá iyo wixii ka dambeeya"
     },
     {
       "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
       "url": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-11-27T13:44:00+00:00",
-      "title_so": null
+      "published": "2026-11-27T13:44:00+00:00"
     },
     {
       "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
       "url": "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack",
       "source": "Decrypt",
       "category": "Crypto",
-      "published": "2026-11-27T13:24:17+00:00",
-      "title_so": null
+      "published": "2026-11-27T13:24:17+00:00"
     },
     {
       "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
       "url": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-11-27T13:19:10+00:00",
-      "title_so": null
+      "published": "2026-11-27T13:19:10+00:00"
     },
     {
       "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
       "url": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-11-27T12:39:54+00:00",
-      "title_so": null
+      "published": "2026-11-27T12:39:54+00:00"
     },
     {
       "title": "Austria-supervised crypto firms report 20.4B euros in H1 trading volume",
@@ -334,8 +386,7 @@
       "url": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-11-27T11:34:37+00:00",
-      "title_so": null
+      "published": "2026-11-27T11:34:37+00:00"
     },
     {
       "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
@@ -462,16 +513,14 @@
       "url": "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-11-27T04:45:47+00:00",
-      "title_so": null
+      "published": "2026-11-27T04:45:47+00:00"
     },
     {
       "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
       "url": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-11-27T04:29:47+00:00",
-      "title_so": null
+      "published": "2026-11-27T04:29:47+00:00"
     },
     {
       "title": "AI is driving a flood of crypto bug reports. Now it’s helping sort them",
@@ -502,62 +551,6 @@
       "category": "Economy",
       "published": "2026-11-27T00:02:19+00:00",
       "title_so": "Waa maxay sababta ay u yar tahay makaanikada wizard 'wizard'?"
-    },
-    {
-      "title": "UK to pay 'participation' fee to deliver EU deals",
-      "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-11-26T23:17:12+00:00",
-      "title_so": "UK si ay u bixiso khidmada ka qaybgalka' si ay u keento heshiisyada EU"
-    },
-    {
-      "title": "Asia made a big AI bet on Nvidia. What happens now?",
-      "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-11-26T23:08:12+00:00",
-      "title_so": "Aasiya waxay sameysay sharadka AI weyn Nvidia. Maxaa dhacaya hadda?"
-    },
-    {
-      "title": "‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express",
-      "url": "https://cointelegraph.com/magazine/very-racist-netflix-sbf-series-bitmarts-319m-shortfall-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-11-26T22:39:46+00:00",
-      "title_so": "Taxanaha Netflix SBF 'Aad cunsuri ah', BitMart's $ 319m dhimis: Asia Express"
-    },
-    {
-      "title": "Vibecoded GTA 6 PC Ports Are Now Rendering In-Game Graphics Despite Take-Two Crackdown",
-      "url": "https://decrypt.co/384061/vibecoded-gta-6-pc-ports-are-now-rendering-in-game-graphics-despite-take-two-crackdown",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-11-26T22:01:02+00:00",
-      "title_so": "Vibecoded GTA 6 PC Ports ayaa hadda soo bandhigaya garaafyada ciyaarta dhexdeeda in kasta oo la qaaday-labo dildilaac ah"
-    },
-    {
-      "title": "What Is Self-Custody? How to Hold Your Own Crypto Keys",
-      "url": "https://decrypt.co/resources/what-is-self-custody-how-to-hold-your-own-crypto-keys",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-11-26T21:01:03+00:00",
-      "title_so": "Waa maxay is-xannaanaynta? Sida Loo Qabto Furayaashaada Crypto"
-    },
-    {
-      "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-      "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-11-26T19:55:58+00:00",
-      "title_so": "Feysal Islam: Waa maxay sababta canshuuraha cusub ee Trump ay uga yar yihiin khatarta"
-    },
-    {
-      "title": "Before the Sell-Off, AI Stocks Showed Dot-Com-Level Bubble Signals: Study",
-      "url": "https://decrypt.co/384066/before-the-sell-off-ai-stocks-showed-dot-com-level-bubble-signals-study",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-11-26T19:01:02+00:00",
-      "title_so": "Kahor Iibinta, Kaydka AI waxay tuseen Calaamadaha Xumbo-Com-Heerka: Daraasad"
     }
   ]
 }
