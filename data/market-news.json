@@ -1,68 +1,28 @@
 {
-  "updated_at": "2026-12-04T04:29:45.532842+00:00",
+  "updated_at": "2026-12-04T14:59:28.442865+00:00",
   "items": [
     {
-      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-      "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-04T14:22:07+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+      "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-04T13:49:00+00:00",
+      "title_so": null
+    },
+    {
+      "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+      "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-04T04:16:22+00:00",
-      "title_so": null
-    },
-    {
-      "title": "Number of billionaires hits record high, banking giant says",
-      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-04T01:51:56+00:00",
-      "title_so": null
-    },
-    {
-      "title": "Trump signs law making data centers pay their own grid costs",
-      "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-04T00:37:19+00:00",
-      "title_so": null
-    },
-    {
-      "title": "Why people see totally different social media comments",
-      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-04T00:14:54+00:00",
-      "title_so": null
-    },
-    {
-      "title": "Three pairs of scissors? How to win at Secret Santa gifting",
-      "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-04T00:09:49+00:00",
-      "title_so": null
-    },
-    {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-03T23:02:31+00:00",
-      "title_so": null
-    },
-    {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-03T22:51:27+00:00",
-      "title_so": null
-    },
-    {
-      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-03T22:27:13+00:00",
+      "published": "2026-12-04T13:32:32+00:00",
       "title_so": null
     },
     {
@@ -70,104 +30,340 @@
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-03T22:21:25+00:00",
+      "published": "2026-12-04T13:27:41+00:00",
       "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
+    },
+    {
+      "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
+      "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-04T13:17:47+00:00",
+      "title_so": null
+    },
+    {
+      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+      "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-04T13:01:00+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-04T12:41:08+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+      "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-04T12:38:40+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Designer Sir Paul Smith pledges estate to foundation",
+      "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-04T12:37:44+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
+      "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-04T12:27:35+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-04T12:17:26+00:00",
+      "title_so": null
+    },
+    {
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-04T12:17:21+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-04T11:55:07+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+      "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-04T11:20:46+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+      "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-04T11:01:10+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Live updates: Bitcoin gets small bump from soft jobs numbers, but quantum threat remains the focus",
+      "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-04T11:00:12+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+      "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-04T10:54:21+00:00",
+      "title_so": null
+    },
+    {
+      "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+      "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-04T10:45:01+00:00",
+      "title_so": null
+    },
+    {
+      "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
+      "url": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-04T10:36:15+00:00",
+      "title_so": null
+    },
+    {
+      "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+      "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-04T10:27:10+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-04T10:09:32+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
+      "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-04T09:41:21+00:00"
+    },
+    {
+      "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+      "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-04T09:40:24+00:00"
+    },
+    {
+      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+      "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-04T07:52:32+00:00"
+    },
+    {
+      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+      "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-04T07:17:55+00:00"
+    },
+    {
+      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+      "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-04T06:48:07+00:00"
+    },
+    {
+      "title": "Who are the winners and losers from the Scottish Budget?",
+      "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-04T06:26:00+00:00"
+    },
+    {
+      "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+      "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-04T06:05:43+00:00"
+    },
+    {
+      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+      "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-04T04:53:55+00:00"
+    },
+    {
+      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+      "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-04T04:52:59+00:00"
+    },
+    {
+      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-04T04:16:22+00:00"
+    },
+    {
+      "title": "Number of billionaires hits record high, banking giant says",
+      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-04T01:51:56+00:00"
+    },
+    {
+      "title": "Trump signs law making data centers pay their own grid costs",
+      "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-04T00:37:19+00:00"
+    },
+    {
+      "title": "Why people see totally different social media comments",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-04T00:14:54+00:00"
+    },
+    {
+      "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
+      "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-04T00:09:49+00:00"
+    },
+    {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-03T22:51:27+00:00"
+    },
+    {
+      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-03T22:27:13+00:00"
     },
     {
       "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
       "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-03T22:10:02+00:00",
-      "title_so": null
+      "published": "2026-12-03T22:10:02+00:00"
     },
     {
       "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
       "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
       "source": "Decrypt",
       "category": "Crypto",
-      "published": "2026-12-03T22:06:03+00:00",
-      "title_so": null
+      "published": "2026-12-03T22:06:03+00:00"
     },
     {
       "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
       "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-03T21:58:24+00:00",
-      "title_so": null
+      "published": "2026-12-03T21:58:24+00:00"
     },
     {
       "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
       "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-03T21:42:27+00:00",
-      "title_so": null
+      "published": "2026-12-03T21:42:27+00:00"
     },
     {
       "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
       "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
       "source": "Decrypt",
       "category": "Crypto",
-      "published": "2026-12-03T21:16:02+00:00",
-      "title_so": null
+      "published": "2026-12-03T21:16:02+00:00"
     },
     {
       "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
       "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-03T21:09:19+00:00",
-      "title_so": null
+      "published": "2026-12-03T21:09:19+00:00"
     },
     {
       "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
       "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
       "source": "Decrypt",
       "category": "Crypto",
-      "published": "2026-12-03T20:36:28+00:00",
-      "title_so": null
+      "published": "2026-12-03T20:36:28+00:00"
     },
     {
       "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
       "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-03T20:19:09+00:00",
-      "title_so": null
+      "published": "2026-12-03T20:19:09+00:00"
     },
     {
       "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
       "url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
       "source": "Decrypt",
       "category": "Crypto",
-      "published": "2026-12-03T19:38:02+00:00",
-      "title_so": null
+      "published": "2026-12-03T19:38:02+00:00"
     },
     {
       "title": "China seeks to regulate relationships between humans and robots",
       "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-03T18:53:03+00:00",
-      "title_so": null
+      "published": "2026-12-03T18:53:03+00:00"
     },
     {
       "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
       "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-03T18:49:01+00:00",
-      "title_so": null
+      "published": "2026-12-03T18:49:01+00:00"
     },
     {
       "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
       "url": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
       "source": "Decrypt",
       "category": "Crypto",
-      "published": "2026-12-03T18:36:02+00:00",
-      "title_so": null
+      "published": "2026-12-03T18:36:02+00:00"
     },
     {
       "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
@@ -315,205 +511,6 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-03T12:38:49+00:00"
-    },
-    {
-      "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-03T12:36:41+00:00"
-    },
-    {
-      "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
-      "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-03T12:10:56+00:00"
-    },
-    {
-      "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
-      "url": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-03T12:02:13+00:00"
-    },
-    {
-      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-03T11:48:26+00:00"
-    },
-    {
-      "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
-      "url": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-03T11:28:20+00:00"
-    },
-    {
-      "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
-      "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-03T11:23:21+00:00"
-    },
-    {
-      "title": "South Korea delays crypto income tax for fourth time",
-      "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-03T11:18:48+00:00"
-    },
-    {
-      "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
-      "url": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-03T11:11:40+00:00"
-    },
-    {
-      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-      "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-03T10:27:34+00:00"
-    },
-    {
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-03T10:18:30+00:00"
-    },
-    {
-      "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
-      "url": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-03T10:12:22+00:00"
-    },
-    {
-      "title": "Live updates: Bitcoin pulls off worst levels as Bitcoin Core developers promise imminent quantum fix",
-      "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-03T10:00:49+00:00"
-    },
-    {
-      "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
-      "url": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-03T09:20:35+00:00"
-    },
-    {
-      "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
-      "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-03T09:13:18+00:00"
-    },
-    {
-      "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
-      "url": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-03T08:56:27+00:00"
-    },
-    {
-      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-03T08:21:03+00:00"
-    },
-    {
-      "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
-      "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-03T07:28:07+00:00"
-    },
-    {
-      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-03T07:12:58+00:00",
-      "title_so": "Qiimaha batroolka ayaa hoos u dhacay 16p bishii Nofembar taas oo ah hoos u dhaca ugu weyn ee billaha ah"
-    },
-    {
-      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-      "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-03T06:46:21+00:00"
-    },
-    {
-      "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-      "url": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-03T05:46:06+00:00"
-    },
-    {
-      "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-03T05:45:09+00:00"
-    },
-    {
-      "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-      "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-03T05:14:43+00:00"
-    },
-    {
-      "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
-      "url": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-03T04:32:15+00:00"
-    },
-    {
-      "title": "Cash is getting tight again and the Dollar Index is rallying",
-      "url": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-03T03:30:30+00:00"
-    },
-    {
-      "title": "California becomes 14th state to sue Kalshi over sports contracts",
-      "url": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-03T01:41:54+00:00",
-      "title_so": "Kaliforniya ayaa noqotay gobolka 14-aad ee Kalshi ku dacweeya qandaraasyo isboorti"
-    },
-    {
-      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-03T00:52:38+00:00"
-    },
-    {
-      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-03T00:31:07+00:00"
-    },
-    {
-      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
-      "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-03T00:01:33+00:00",
-      "title_so": "Waxaa lagu sameeyay Jamie Laing ee Chelsea: Waxay igu qaadatay waqti dheer inaan helo kalsooni"
     }
   ]
 }
