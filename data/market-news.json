@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-06T00:12:58.383000+00:00",
+  "updated_at": "2026-12-06T07:46:48.801515+00:00",
   "items": [
+    {
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-06T00:57:49+00:00",
+      "title_so": "Ma u baahan tahay xisaab bangi oo kayd ah? Waa maxay sababta malaayiin qof ay hore u leeyihiin mid"
+    },
     {
       "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
       "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
@@ -98,12 +106,12 @@
       "title_so": "Warbaahinta Trump ayaa ku wareejisa $25M si ay u daboosho wicitaanka margin ee deynta ay taageerto Bitcoin: Warbixin"
     },
     {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-05T02:34:15+00:00",
-      "title_so": "Trump ayaa difaacay Jensen Huang maalin ka dib markii uu maamulaha Nvidia uu ku shiday Congress-ka"
+      "published": "2026-12-05T03:44:06+00:00",
+      "title_so": "Huang wuxuu yidhi \"ma xasuusto\" iyo \"ma aqaan\" in ka badan 250 jeer marqaati albaabadu u xidhan yihiin"
     },
     {
       "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
@@ -128,6 +136,14 @@
       "category": "Crypto",
       "published": "2026-12-05T01:33:03+00:00",
       "title_so": "Wicitaannada margin ayaa ka socda warshadaha oo dhan sida sanka bitcoin, Maple Finance ayaa leh"
+    },
+    {
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-05T01:32:28+00:00",
+      "title_so": "Warren Buffett waxa uu sameeyay balaayiin – waa kuwan waxa aad ka baran karto habkiisa lacagta"
     },
     {
       "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
@@ -494,63 +510,56 @@
       "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-04T10:45:01+00:00"
+      "published": "2026-12-04T10:45:01+00:00",
+      "title_so": "Aasaasaha MakerDAO Rune Christensen ayaa ka tagaya Sky board 3 maalmood ka dib markii uu sheegay inuu joogi doono"
     },
     {
       "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
       "url": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
       "source": "Decrypt",
       "category": "Crypto",
-      "published": "2026-12-04T10:36:15+00:00"
+      "published": "2026-12-04T10:36:15+00:00",
+      "title_so": "'Maxay ahayd tilmaantii ugu horreysay, Sherlock?': Senator Grill Jensen Huang oo ka hadlay Chips-ka Shiinaha"
     },
     {
       "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
       "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-04T10:27:10+00:00"
+      "published": "2026-12-04T10:27:10+00:00",
+      "title_so": "Dakhliga OpenAI ayaa la sheegay inuu hoos u dhacay bartilmaameedkii, taasoo dhalisay iibka AI ee caalamiga ah"
     },
     {
       "title": "Bitcoin hits two-year low over AI encryption fears",
       "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-04T10:09:32+00:00"
+      "published": "2026-12-04T10:09:32+00:00",
+      "title_so": "Bitcoin ayaa ku dhufatay laba sano ka hooseeya cabsida sirta AI"
     },
     {
       "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
       "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-04T09:41:21+00:00"
+      "published": "2026-12-04T09:41:21+00:00",
+      "title_so": "Hyperliquid wuxuu leeyahay blockchain-keeda ugu weyn waa 'si fiican u taagan yahay inuu u guuro ka dib-quntum'"
     },
     {
       "title": "Hardware wallet implants may share a source, Mark Karpelès says",
       "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-04T09:40:24+00:00"
+      "published": "2026-12-04T09:40:24+00:00",
+      "title_so": "Qalabka jeebka lagu rakibo waxa laga yaabaa inay wadaagaan isha, Mark Karpelès ayaa yidhi"
     },
     {
       "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
       "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-04T07:52:32+00:00"
-    },
-    {
-      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-      "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-04T07:17:55+00:00"
-    },
-    {
-      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-      "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-04T06:48:07+00:00"
+      "published": "2026-12-04T07:52:32+00:00",
+      "title_so": "Metaplanet waxay hoos u dhigtaa 100k Bitcoin bartilmaameedka, waxaa laga yaabaa inay iibiso qiyaastii 15% ee hantida"
     }
   ]
 }
