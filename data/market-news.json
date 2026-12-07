@@ -1,13 +1,61 @@
 {
-  "updated_at": "2026-12-06T17:58:11.461615+00:00",
+  "updated_at": "2026-12-07T00:20:54.970344+00:00",
   "items": [
     {
-      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-07T00:05:38+00:00",
+      "title_so": "Shirkado diyaaradeed oo miisaaniyadeed oo badan ma kici doona oo qiimaha tigidhku ma kici doonaa?"
+    },
+    {
+      "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-07T00:05:33+00:00",
+      "title_so": "Wareegyada leexashada iyo iibsashada xiisaha leh - saddex siyaabood oo loo badbaadiyo bisha Disembar"
+    },
+    {
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-06T23:49:31+00:00",
+      "title_so": "Cryptography ka dambeeya Tornado Cash 'lama aamini karo,' EF ayaa tiri"
+    },
+    {
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-06T23:18:18+00:00",
+      "title_so": "Crypto ayaa dib u dagaalantay! AI ma heshay albaabka danbe ee NSA qarsoodi ah? Hodler's Digest"
+    },
+    {
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-06T19:30:00+00:00",
+      "title_so": "Furitaanka habka hanjabaadaha AI ee loo yaqaan 'cryptography' ayaa shaaca laga qaaday: Gobolka Crypto"
+    },
+    {
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-06T18:46:09+00:00",
+      "title_so": "Tirooyinka xoogga badan iyo faahfaahinta ka dambeysa khiyaanada Man City - in ka badan 958 bog"
+    },
+    {
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
       "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-06T16:31:23+00:00",
-      "title_so": "Cabsida ugu sarreysa: Bitcoin VIX ayaa kor u dhaaftay heerkeedii ugu sarreeyay intii lagu jiray burburkii FTX toddobaadkan"
+      "title_so": "Cabsida ugu sarreysa: Bitcoin VIX ayaa kor u dhaaftay heerkeedii ugu sarreeyay intii lagu jiray burburkii FTX"
     },
     {
       "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
@@ -512,54 +560,6 @@
       "category": "Economy",
       "published": "2026-12-04T13:26:00+00:00",
       "title_so": "Wall Street si loo bilaabo ganacsiga wadaaga habeenkii oo dhan"
-    },
-    {
-      "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-      "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-04T13:17:47+00:00",
-      "title_so": "Daqiiqada Subaxda: Soosaarayaasha Muhiimka ah ee Bitcoin Waxay Balanqaadayaan Soo jeedinta Quantum dhamaadka Janaayo"
-    },
-    {
-      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-      "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-04T13:01:00+00:00",
-      "title_so": "BlackRock wuxuu leeyahay wadaagista khidmadda L2 waxay hagaajin kartaa qiimaha Ether-ka"
-    },
-    {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-04T12:41:08+00:00",
-      "title_so": "Jensen Huang wuxuu sheegay in Chips-ka AI loo soo galiyay Shiinaha si ay u dhaawacaan dhageysiga Senate-ka"
-    },
-    {
-      "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-      "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-04T12:38:40+00:00",
-      "title_so": "Indhaha Gemini waxay u wareegaan Amazon ka dib digniinta maamulaha Cloudflare ee crypto"
-    },
-    {
-      "title": "Designer Sir Paul Smith pledges estate to foundation",
-      "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-04T12:37:44+00:00",
-      "title_so": "Naqshadeeye Sir Paul Smith wuxuu ballan qaaday hanti aasaaska"
-    },
-    {
-      "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-      "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-04T12:27:35+00:00",
-      "title_so": "Metaplanet waxay iibin kartaa 15% Seeraarkeeda, waxayna goyn kartaa 100,000 BTC Bartilmaameedka"
     }
   ]
 }
