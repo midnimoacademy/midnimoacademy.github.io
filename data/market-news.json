@@ -1,21 +1,61 @@
 {
-  "updated_at": "2026-12-11T23:41:55.837869+00:00",
+  "updated_at": "2026-12-12T14:54:15.431169+00:00",
   "items": [
     {
-      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-      "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+      "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-11T23:38:01+00:00",
-      "title_so": null
+      "published": "2026-12-12T13:38:00+00:00",
+      "title_so": "Bitcoin waxay dib ugu noqotaa $48,000 marka ay xidho xidhidh sagaal todobaad ah"
     },
     {
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-11T21:57:21+00:00",
-      "title_so": null
+      "published": "2026-12-12T13:19:00+00:00",
+      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
+    },
+    {
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-12T12:02:00+00:00",
+      "title_so": "Madaxa Coinbase Armstrong ayaa sheegay in crypto ay noqon doonto lacagta la doorbido ee AI"
+    },
+    {
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-12T11:14:55+00:00",
+      "title_so": "Ryanair iyo Jet2 waxaa ku dhacay jebinta xogta 575,000 oo rakaab ah"
+    },
+    {
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-12T09:13:00+00:00",
+      "title_so": "Scaramucci wuxuu leeyahay qiimaha Bitcoin waxaa laga yaabaa inuu hoos u dhaco-$30,000: Warbixin"
+    },
+    {
+      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+      "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-12T06:44:00+00:00",
+      "title_so": "ECB waxay tixgelinaysaa euro dijital ah oo la qabsan karo oo lagu ilaaliyo 'cryptoagility,' warbixin ayaa leh"
+    },
+    {
+      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+      "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-11T23:38:01+00:00",
+      "title_so": "Ka dib markii AI cunay maalgelinta abuurka, crypto venture wuxuu wajahayaa xisaabinta 2027"
     },
     {
       "title": "US lawmaker moves to block CFTC’s prediction market framework",
@@ -23,7 +63,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-12-11T21:52:25+00:00",
-      "title_so": null
+      "title_so": "Xildhibaanka Mareykanka ayaa u dhaqaaqay si uu u xannibo qaabka suuqa saadaasha ee CFTC"
     },
     {
       "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
@@ -31,7 +71,7 @@
       "source": "BBC Business",
       "category": "Economy",
       "published": "2026-12-11T21:49:15+00:00",
-      "title_so": null
+      "title_so": "Jensen Huang ma uusan hubin in uu haysto fasax ammaan. Sidee taasi suurtogal u tahay?"
     },
     {
       "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
@@ -39,15 +79,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-12-11T21:32:38+00:00",
-      "title_so": null
-    },
-    {
-      "title": "Ryanair reports data breach, affecting half a million passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-11T21:22:27+00:00",
-      "title_so": null
+      "title_so": "Mesh waxay ku fidday Brazil iibsashada Aurex, iyada oo la taabanayo shabakadda lacag bixinta Pix"
     },
     {
       "title": "Ledger finds 7 more apps affected by private key vulnerability",
@@ -55,7 +87,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-12-11T19:59:39+00:00",
-      "title_so": null
+      "title_so": "Ledger wuxuu helay 7 apps oo kale oo ay saamaysay dayacanka furaha gaarka ah"
     },
     {
       "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
@@ -63,7 +95,7 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-11T19:29:53+00:00",
-      "title_so": null
+      "title_so": "Wakiilada AI waxay noqdeen kuwa caadiga ah sanadka 2026, laakiin isticmaalkooda crypto inta badan waxa uu ku koobnaa lacag bixinta yar yar. Taasi waxa laga yaabaa in aanay isbeddelin 2027"
     },
     {
       "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
@@ -71,7 +103,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-12-11T17:43:44+00:00",
-      "title_so": null
+      "title_so": "Indhaha Seeraar $45K sida saliiddu hoos u dhacayso, kaydkii tignoolajiyada ayaa dib u soo laabtay"
     },
     {
       "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
@@ -79,7 +111,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-12-11T17:05:44+00:00",
-      "title_so": null
+      "title_so": "Goldman Sachs waxay tirtirtaa dakhliga Bitcoin ETF maaddaama iibsigu beddelo buugga ciyaarta"
     },
     {
       "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
@@ -87,7 +119,7 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-11T16:03:00+00:00",
-      "title_so": null
+      "title_so": "Mulkiilaha Kraken Payward ayaa u soo bandhigay FalconX ku dhawaad ​​$2 bilyan sanadkii hore"
     },
     {
       "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
@@ -95,7 +127,7 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-11T15:54:34+00:00",
-      "title_so": null
+      "title_so": "AI waxay xalinaysaa xisaabta oo mar u muuqatay mid aan macquul ahayn. Maxay taasi uga dhigan tahay Bitcoin 2027?"
     },
     {
       "title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
@@ -103,7 +135,7 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-11T15:24:33+00:00",
-      "title_so": null
+      "title_so": "Onchain perps waxay ku xidhan tahay kobaca 2027 - iyada oo la sii marayo biraha Wall Street, oo ay ku jiraan khataraha dareeraha ah"
     },
     {
       "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
@@ -111,7 +143,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-12-11T15:03:37+00:00",
-      "title_so": null
+      "title_so": "Bitcoin Slide Under $46K sida Xoogga Dollarka iyo Feed-ka Feed-ku wuxuu ku Miisaamaa Crypto"
     },
     {
       "title": "Reports of bitcoin's death have always been greatly exaggerated",
@@ -119,7 +151,7 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-11T14:45:41+00:00",
-      "title_so": null
+      "title_so": "Warbixinnada dhimashada bitcoin ayaa had iyo jeer si weyn loo buunbuuniyay"
     },
     {
       "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
@@ -127,39 +159,35 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-12-11T14:02:30+00:00",
-      "title_so": null
+      "title_so": "'Uma maleynayo inuu noqon doono maamulaha guud': sharci-yaqaannada ayaa canaantay Jensen Huang ka dib dhageysi qarsoodi ah"
     },
     {
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
       "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-11T13:53:36+00:00",
-      "title_so": null
+      "published": "2026-12-11T13:53:36+00:00"
     },
     {
       "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
       "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-11T13:47:05+00:00",
-      "title_so": null
+      "published": "2026-12-11T13:47:05+00:00"
     },
     {
       "title": "NHS contract with Palantir to cost three times original estimate",
       "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-11T13:44:53+00:00",
-      "title_so": null
+      "published": "2026-12-11T13:44:53+00:00"
     },
     {
       "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
       "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
       "source": "Decrypt",
       "category": "Crypto",
-      "published": "2026-12-11T13:33:44+00:00",
-      "title_so": null
+      "published": "2026-12-11T13:33:44+00:00"
     },
     {
       "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
@@ -482,34 +510,6 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-10T18:01:59+00:00"
-    },
-    {
-      "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
-      "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-10T17:56:41+00:00"
-    },
-    {
-      "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-      "url": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-10T17:46:30+00:00"
-    },
-    {
-      "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
-      "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-10T17:30:39+00:00"
-    },
-    {
-      "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
-      "url": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-10T17:06:15+00:00"
     }
   ]
 }
