@@ -1,6 +1,224 @@
 {
-  "updated_at": "2026-12-16T05:59:49.806405+00:00",
+  "updated_at": "2026-12-16T17:22:50.187179+00:00",
   "items": [
+    {
+      "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
+      "url": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-16T17:15:02+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+      "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-16T16:24:15+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+      "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-16T16:18:09+00:00",
+      "title_so": null
+    },
+    {
+      "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
+      "url": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-16T16:01:47+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Crypto Long & Short: Pre-IPO perpetuals called Anthropic’s open within 0.2%",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-16T16:00:00+00:00",
+      "title_so": null
+    },
+    {
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-16T14:30:12+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Travelodge criticised for ending bookings for rough sleepers",
+      "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-16T14:12:01+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Bitcoin's obituaries are back, and that's a good thing",
+      "url": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-16T14:00:00+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-16T13:44:09+00:00",
+      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
+    },
+    {
+      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+      "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-16T13:15:00+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
+      "url": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-16T13:13:29+00:00",
+      "title_so": null
+    },
+    {
+      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+      "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-16T13:05:34+00:00",
+      "title_so": null
+    },
+    {
+      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+      "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-16T13:01:02+00:00",
+      "title_so": null
+    },
+    {
+      "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+      "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-16T13:00:00+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Why cyber hacking is helping revive technology many thought obsolete",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-16T12:39:36+00:00",
+      "title_so": null
+    },
+    {
+      "title": "What is happening to UK prices?",
+      "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-16T12:28:25+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-16T12:21:44+00:00",
+      "title_so": null
+    },
+    {
+      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-16T12:01:59+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Live updates: Bitcoin set to re-test lows as stocks and dollar surge",
+      "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-16T12:01:03+00:00",
+      "title_so": null
+    },
+    {
+      "title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
+      "url": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-16T11:05:11+00:00",
+      "title_so": null
+    },
+    {
+      "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
+      "url": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-16T10:45:46+00:00",
+      "title_so": null
+    },
+    {
+      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-16T10:26:07+00:00"
+    },
+    {
+      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-16T10:05:34+00:00"
+    },
+    {
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-16T09:11:30+00:00"
+    },
+    {
+      "title": "Government to propose £150 fee on all households to fund BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-16T09:09:25+00:00"
+    },
+    {
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-16T08:43:09+00:00"
+    },
+    {
+      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-16T08:07:29+00:00"
+    },
+    {
+      "title": "Tesco plans grocery deliveries by drone",
+      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-16T07:44:32+00:00",
+      "title_so": "Tesco waxa ay qorshaysaa in ay geyso raashinka aan duuliyaha lahayn"
+    },
     {
       "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
       "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -42,28 +260,12 @@
       "title_so": "Ku degdegista boorsooyinka badbaadada ah ee quantum-ku maaha mid u qalma khatarta, ayuu yidhi Ethereum dev"
     },
     {
-      "title": "Tesco plans grocery deliveries by drone",
-      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-16T00:16:03+00:00",
-      "title_so": "Tesco waxa ay qorshaysaa in ay geyso raashinka aan duuliyaha lahayn"
-    },
-    {
       "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
       "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-12-15T22:32:00+00:00",
       "title_so": "xQc's Kalfadhiga Codaynta Xanaaqa wuxuu muujinayaa sababta injineernimada degdega ah ee AI uu si rasmi ah u dhintay"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-15T22:31:49+00:00",
-      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
     },
     {
       "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
@@ -329,188 +531,6 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-12-15T12:49:58+00:00"
-    },
-    {
-      "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-15T12:15:00+00:00"
-    },
-    {
-      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-      "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-15T11:50:46+00:00"
-    },
-    {
-      "title": "Euroclear, French central bank launch tokenized debt in $322B market",
-      "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-15T11:39:06+00:00"
-    },
-    {
-      "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
-      "url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-15T11:30:00+00:00"
-    },
-    {
-      "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-      "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-15T11:11:07+00:00"
-    },
-    {
-      "title": "EU regulator urges crypto users to avoid unauthorized providers",
-      "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-15T10:57:55+00:00"
-    },
-    {
-      "title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
-      "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-15T10:46:49+00:00"
-    },
-    {
-      "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-      "url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-15T10:40:27+00:00"
-    },
-    {
-      "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
-      "url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-15T10:21:44+00:00"
-    },
-    {
-      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
-      "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-15T09:48:27+00:00"
-    },
-    {
-      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-15T08:44:20+00:00"
-    },
-    {
-      "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
-      "url": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-15T07:53:16+00:00"
-    },
-    {
-      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-      "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-15T07:49:13+00:00"
-    },
-    {
-      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
-      "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-15T05:38:11+00:00"
-    },
-    {
-      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
-      "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-15T04:42:43+00:00"
-    },
-    {
-      "title": "US signs trade deals with Vietnam and India at G20",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-15T04:05:57+00:00"
-    },
-    {
-      "title": "First major redesign of euro banknotes revealed",
-      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-15T02:21:05+00:00"
-    },
-    {
-      "title": "US states sue to block CFTC’s new prediction market rule",
-      "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-15T01:43:07+00:00"
-    },
-    {
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-15T00:03:13+00:00"
-    },
-    {
-      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-      "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-14T23:39:02+00:00"
-    },
-    {
-      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
-      "url": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-14T23:13:16+00:00"
-    },
-    {
-      "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-      "url": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-14T22:36:03+00:00"
-    },
-    {
-      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-      "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-14T22:29:25+00:00"
-    },
-    {
-      "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-      "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-14T22:09:44+00:00"
-    },
-    {
-      "title": "US regulator kicks off stablecoin licensing under new federal rules",
-      "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-14T21:51:41+00:00"
-    },
-    {
-      "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-      "url": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-14T20:36:02+00:00"
     }
   ]
 }
