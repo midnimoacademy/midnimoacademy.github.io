@@ -1,6 +1,70 @@
 {
-  "updated_at": "2026-12-18T19:49:35.449723+00:00",
+  "updated_at": "2026-12-19T00:38:39.457205+00:00",
   "items": [
+    {
+      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+      "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-18T23:42:28+00:00",
+      "title_so": "Sarreeye ciidan oo ku guuleystay $400,000 ganacsiga Polymarket Maduro ayaa lagu xukumay khiyaano silig"
+    },
+    {
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-18T22:05:48+00:00",
+      "title_so": "Binance waxay xaddidaysaa wax kala iibsiga KuCoin ka dib cunaqabataynta EU"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-18T21:58:56+00:00",
+      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
+    },
+    {
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-18T21:36:02+00:00",
+      "title_so": "Xatooyada Crypto ayaa sare u kacday rikoor $ 10 bilyan sanadka 2026- iyadoo Waqooyiga Kuuriya ay ka dambeeyaan inta badan"
+    },
+    {
+      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-18T21:31:21+00:00",
+      "title_so": "Bittensor waxay u cusboonaysiisay saxeexyada u adkaysta tirada leh ee degdega ah ee 'dilka'"
+    },
+    {
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-18T21:09:22+00:00",
+      "title_so": "Texas waxay aqbashaa khidmadaha korantada cusub ee macdanta Bitcoin, xarumaha xogta AI"
+    },
+    {
+      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+      "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-18T20:49:01+00:00",
+      "title_so": "Baarlamaanka Faransiiska ayaa meel mariyey miisaaniyada 2027 iyada oo aan cashuur isdhaafsi la'aan ah"
+    },
+    {
+      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+      "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-18T20:42:03+00:00",
+      "title_so": "Shaqaalaha SEC waxay u fidiyaan gargaarka Bullish, Equiniti stock tokenization"
+    },
     {
       "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
       "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
@@ -56,14 +120,6 @@
       "category": "Economy",
       "published": "2026-12-18T16:25:48+00:00",
       "title_so": "Weligeen ma aragno weerarradan badan ee internetka. Tani waa sababta ay u dhacayaan"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-18T14:43:56+00:00",
-      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
     },
     {
       "title": "Bitget secures Dubai license for spot and margin crypto trading",
@@ -146,12 +202,12 @@
       "title_so": "OKX waxay ku qiimaysay kala-soocida kala duwanaanshaha korodhka mugga Yurub"
     },
     {
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
+      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
       "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-18T10:37:46+00:00",
-      "title_so": "Cusboonaysiinta tooska ah: Bitcoin ayaa soo jiidata heerarkii ugu xumaa iyadoo kaydka uu kor u sii kacayo"
+      "title_so": "Cusboonaysiinta tooska ah: Bitcoin ayaa soo jiidata heerarkii ugu xumaa iyadoo kaydka uu sare u kacayo"
     },
     {
       "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
@@ -166,42 +222,48 @@
       "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-18T10:28:56+00:00"
+      "published": "2026-12-18T10:28:56+00:00",
+      "title_so": "Baahi weyn oo loo qabo Grand Theft Auto VI ayaa kor u qaadaysa iibinta dukaamada"
     },
     {
       "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
       "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-18T09:54:19+00:00"
+      "published": "2026-12-18T09:54:19+00:00",
+      "title_so": "Horumarinta Bitcoin waxay daaha ka rogtay 'Waystone' si ay BTC uga ilaaliyaan xatooyada quantum"
     },
     {
       "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
       "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-18T08:12:12+00:00"
+      "published": "2026-12-18T08:12:12+00:00",
+      "title_so": "Japan ayaa mar kale kor u qaaday heerka ribada, isaga oo sannadka ku soo afjaraya korodhka ugu badan tan iyo 1989kii"
     },
     {
       "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
       "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-18T07:52:10+00:00"
+      "published": "2026-12-18T07:52:10+00:00",
+      "title_so": "Bangiga Japan ayaa kor u qaaday 31-sano oo sarreeya iyadoo adkeynta caalamiga ah ay kor u kacayso"
     },
     {
       "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
       "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-18T07:48:21+00:00"
+      "published": "2026-12-18T07:48:21+00:00",
+      "title_so": "Elizabeth Holmes waxay doonaysaa inay ka noqoto xukun been abuur ah iyadoo sheegtay in caddaymaha la qariyay"
     },
     {
       "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
       "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-18T07:24:15+00:00"
+      "published": "2026-12-18T07:24:15+00:00",
+      "title_so": "Ether waxay dib u soo ceshatay kaalinta 2 ee USDT iyadoo Seeraar ay hoos uga dhacday $45K"
     },
     {
       "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
@@ -240,7 +302,8 @@
       "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-18T00:42:47+00:00"
+      "published": "2026-12-18T00:42:47+00:00",
+      "title_so": "Avengersku ma soo ururin karaan fursado shaqo oo badan warshadaha filimada ee UK?"
     },
     {
       "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
@@ -497,62 +560,6 @@
       "category": "Crypto",
       "published": "2026-12-17T14:00:00+00:00",
       "title_so": "Xatooyada Crypto ayaa gaartay rikoor $ 10B sanadka 2026 iyadoo AI ay dib u qaabeyneyso khataraha amniga: Chainalysis"
-    },
-    {
-      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-17T13:43:08+00:00",
-      "title_so": "Maxaa ku dhacaya heerka dulsaarka UK iyo maxay ka dhigan tahay amaahda guryaha?"
-    },
-    {
-      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-      "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-17T13:13:17+00:00",
-      "title_so": "Crypto ETFs waxay wajahayaan soo kabasho aan la hubin 2027 ka dib balaayiin ka baxsan US"
-    },
-    {
-      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-      "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-17T13:00:00+00:00",
-      "title_so": "Waalidka Kraken ayaa sharad ku sameeya calaamadaynta si ay uga caawiyaan shirkadaha gaarka loo leeyahay inay kor u qaadaan raasamaal la'aan IPO"
-    },
-    {
-      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-      "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-17T13:00:00+00:00",
-      "title_so": "Saamiyada Tokenized waxay ka helayaan matoorka koritaanka memecoins"
-    },
-    {
-      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-      "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-17T12:30:46+00:00",
-      "title_so": "Fireblocks waxay sheeganayaan in aaladeeda amniga ay ka hortagtay $500M xatooyada crypto ee suurtagalka ah"
-    },
-    {
-      "title": "Bitcoin's scariest signal is here and it has a bullish history",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-17T12:22:17+00:00",
-      "title_so": "Digniinta ugu cabsida badan Bitcoin waa halkan waxayna leedahay taariikh cakiran"
-    },
-    {
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-17T12:02:26+00:00",
-      "title_so": "£83 saadaasha hawlgabka sannadkii waxay ahayd naxdin - waligeed aad uma daahdo inaan bilaabo wax badbaadin"
     }
   ]
 }
