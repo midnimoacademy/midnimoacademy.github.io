@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-19T09:22:49.882691+00:00",
+  "updated_at": "2026-12-19T17:10:32.167135+00:00",
   "items": [
+    {
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-19T15:01:03+00:00",
+      "title_so": "Tartanka Saldhigga iyo Arbitrum-ka ee loo yaqaan Quantum-Caddaynta Walletkaaga Crypto 2027"
+    },
+    {
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-19T15:00:00+00:00",
+      "title_so": "Hanti-dhawrku waxa uu hoos u dhigay cilladda qiimaha 5 bilood ka hor inta aanay ku kicin kayd-bixiyeyaasha Hylo $9.9 milyan"
+    },
+    {
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-19T13:00:00+00:00",
+      "title_so": "Tether ayaa sheegay in ay lacag badan gadaal ka dhigi karto USDT ka dib bitcoin khatarta ah, sharadka dahabka ayaa soo nooleynaya baaritaanka"
+    },
+    {
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-19T12:39:00+00:00",
+      "title_so": "Bitcoin ayaa kor u dhaaftay $47,000 kadib 6% booday iyadoo isu soo baxa crypto uu tirtiray $313 milyan gudaha BTC, ETH gaaban"
+    },
     {
       "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
       "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
@@ -528,38 +560,6 @@
       "category": "Economy",
       "published": "2026-12-17T15:34:08+00:00",
       "title_so": "Heerarka dulsaarka ayaa lagu qabtay 4% codbixinta midi-geeska laakiin Febraayo ayaa suurtagal ah"
-    },
-    {
-      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-      "url": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-17T15:27:34+00:00",
-      "title_so": "Daqiiqada Subaxda: AI waxay ujeedadeedu tahay Bitcoin's Cryptography"
-    },
-    {
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-17T14:04:59+00:00",
-      "title_so": "Poundland ayaa lagu badbaadiyay heshiis daqiiqadihii ugu dambeeyay kaasoo badbaadin doona in ka badan 10,000 oo shaqo ah"
-    },
-    {
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-17T14:03:48+00:00",
-      "title_so": "TikTok ayaa lagu ganaaxay €1.9bn waxaana loo sheegay inay joojiso 'sifada la qabatimay'"
-    },
-    {
-      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-17T14:00:00+00:00",
-      "title_so": "Xatooyada Crypto ayaa gaartay rikoor $ 10B sanadka 2026 iyadoo AI ay dib u qaabeyneyso khataraha amniga: Chainalysis"
     }
   ]
 }
