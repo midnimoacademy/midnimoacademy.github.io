@@ -1,13 +1,165 @@
 {
-  "updated_at": "2026-12-21T00:28:56.941261+00:00",
+  "updated_at": "2026-12-21T10:49:36.163944+00:00",
   "items": [
     {
-      "title": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
+      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+      "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-21T10:37:09+00:00",
+      "title_so": "Maamulaha guud ee Coinbase Brian Armstrong ayaa sheegay in inta badan calaamadaha Crypto ay ahaayeen 'qeylo iyo mala awaal'"
+    },
+    {
+      "title": "US Senate confirms four new SEC, CFTC commissioners",
+      "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-21T10:32:11+00:00",
+      "title_so": "Senate-ka Mareykanka ayaa xaqiijiyay afar SEC cusub, komishanka CFTC"
+    },
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-21T10:22:56+00:00",
+      "title_so": "OpenAI waxay xidhaysaa moodalka AI ka dib markii ay u abuurtay duni maskaxeed 'aroos'"
+    },
+    {
+      "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+      "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-21T10:22:30+00:00",
+      "title_so": "Aasaasihii hore ee Ondo hooyadeed waxay ku guulaysatay xukunka muhiimka ah ee dagaalka xakamaynta: Warbixin"
+    },
+    {
+      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+      "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-21T10:08:20+00:00",
+      "title_so": "Bitcoin ayaa hoos uga dhacday $46k kadib $900M oo bixitaankeeda ETF-ka toddobaadlaha ah"
+    },
+    {
+      "title": "Bitcoin is heading for its first-ever back-to-back annual loss",
+      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-21T10:02:30+00:00",
+      "title_so": "Bitcoin waxay ku sii socotaa luminta sannadlaha ah ee ugu horreeya abid"
+    },
+    {
+      "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+      "url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-21T09:50:01+00:00",
+      "title_so": "Wakiilada OpenAI AI Waxay Qabteen 'Aroos' waxayna Tababareen 'Gabadh' Kadib Badbaadinta Badbaadada"
+    },
+    {
+      "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-21T09:18:10+00:00",
+      "title_so": "Bitcoin ayaa mar kale ku dhibtoonaysa inay ku biirto soo kabashada Wall Street. Waa kan sababta"
+    },
+    {
+      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+      "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-21T09:00:00+00:00",
+      "title_so": "Bitget waxay xaqiijisaa shatiga MiCA ee Austria, indhaha balaarinta Yurub"
+    },
+    {
+      "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+      "url": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-21T08:45:08+00:00",
+      "title_so": "OpenAI waxay soo jiidatay tijaabinta AI ka dib markay bots guursadeen, koriyaan 'gabadh'"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-21T06:00:00+00:00",
+      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
+    },
+    {
+      "title": "Controversial park homes fee could be scrapped",
+      "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-21T05:59:06+00:00",
+      "title_so": "Kharashka guryaha baarkinnada ee muranka dhaliyay waa la tirtiri karaa"
+    },
+    {
+      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+      "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-21T05:56:45+00:00",
+      "title_so": "Binance wuxuu sheegay in Ukraine ay tahay suuq muhiim ah iyada oo la xakameynayo 2027 qorshooyinka sarrifka maxalliga ah"
+    },
+    {
+      "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+      "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-21T05:34:26+00:00",
+      "title_so": "Buundada Dogecoin waxay lumisay $5 milyan ka dib markii uu weeraryahanku mindhicirrada 2 septillion been abuur ah DOGE"
+    },
+    {
+      "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-21T05:16:41+00:00",
+      "title_so": "Soo-gaadhista Bitcoin ee weerarrada quantum-ka mustaqbalka waxay hoos ugu dhacaysaa 1.56 milyan BTC bishii"
+    },
+    {
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-21T03:52:03+00:00",
+      "title_so": "Michael Saylor ma arko 'kiis' oo lagu qasbay dadka haysta Bitcoin inay haajiraan"
+    },
+    {
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-21T01:32:03+00:00",
+      "title_so": "Maamulaha Microsoft wuxuu ka digay khatarta AI inay u tilmaanto miisaanka si ay ugu roonaato tuugada"
+    },
+    {
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-21T00:43:14+00:00",
+      "title_so": "Hayso calaamadaha oo si toos ah u iibi - sida lacag looga sameeyo hadiyadaha kirismaska ​​ee aan la rabin"
+    },
+    {
+      "title": "We're optimistic about the new Spanish government",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-21T00:27:51+00:00",
+      "title_so": "Waxaan rajo ka qabnaa dowladda cusub ee Isbaanishka"
+    },
+    {
+      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
       "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-21T00:22:02+00:00",
-      "title_so": "Adam Back ayaa bartiisa twitterka ku soo qoray Satoshi oo dhaqaajinaya bitcoin-kiisa ayaa kicisay mala-awaalka Axadda"
+      "title_so": "Adam Back wuxuu kiciyay mala-awaal isagoo faallo ka bixinaya Satoshi guuritaanka bitcoin"
     },
     {
       "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
@@ -16,6 +168,14 @@
       "category": "Crypto",
       "published": "2026-12-20T22:21:27+00:00",
       "title_so": "Senatka Mareykanka wuxuu xaqiijinayaa SEC, CFTC magacaabista kuwaas oo dhihi doona xeerarka crypto"
+    },
+    {
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-20T20:05:13+00:00",
+      "title_so": "'Dunesday' waxay gacan ka geysataa burburinta rikoorka xafiiska sanduuqa US $ 465m dhamaadka usbuuca"
     },
     {
       "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
@@ -40,14 +200,6 @@
       "category": "Crypto",
       "published": "2026-12-20T14:00:00+00:00",
       "title_so": "Sida la dagaalanka dambiyada maaliyadeed u caawinayo dambiilayaasha"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-20T12:15:00+00:00",
-      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
     },
     {
       "title": "Microsoft accelerates post-quantum encryption development: Reuters",
@@ -314,14 +466,6 @@
       "title_so": "OKX waxay ku qiimaysay kala-soocida kala duwanaanshaha korodhka mugga Yurub"
     },
     {
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-      "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-18T10:37:46+00:00",
-      "title_so": "Cusboonaysiinta tooska ah: Bitcoin ayaa soo jiidata heerarkii ugu xumaa iyadoo kaydka uu sare u kacayo"
-    },
-    {
       "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
       "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
       "source": "Decrypt",
@@ -354,14 +498,6 @@
       "title_so": "Japan ayaa mar kale kor u qaaday heerka ribada, isaga oo sannadka ku soo afjaraya korodhka ugu badan tan iyo 1989kii"
     },
     {
-      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-      "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-18T07:52:10+00:00",
-      "title_so": "Bangiga Japan ayaa kor u qaaday 31-sano oo sarreeya iyadoo adkeynta caalamiga ah ay kor u kacayso"
-    },
-    {
       "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
       "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -376,14 +512,6 @@
       "category": "Crypto",
       "published": "2026-12-18T07:24:15+00:00",
       "title_so": "Ether waxay dib u soo ceshatay kaalinta 2 ee USDT iyadoo Seeraar ay hoos uga dhacday $45K"
-    },
-    {
-      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-18T05:30:56+00:00",
-      "title_so": "Soosaarayaasha Bitcoin waxay dejiyaan 'Waystone' si ay uga ilaaliyaan kombayutarada quantum"
     },
     {
       "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
@@ -402,28 +530,12 @@
       "title_so": "Xatooyada Crypto ayaa kor u dhaaftay $9bn ilaa heer cusub, cilmi-baarayaashu waxay yiraahdeen"
     },
     {
-      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-      "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-18T01:45:14+00:00",
-      "title_so": "Coinbase waxay ku biirtay OKX bixinta tafaariiqda mustaqbalka ee Australia"
-    },
-    {
       "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
       "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
       "published": "2026-12-18T00:42:47+00:00",
       "title_so": "Avengersku ma soo ururin karaan fursado shaqo oo badan warshadaha filimada ee UK?"
-    },
-    {
-      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-18T00:18:02+00:00",
-      "title_so": "Block waxa uu aqbalay ganaax dhan $964M oo ah ganaax lacageed oo dhan App-ka ka hortagga lacagaha la dhaqay"
     },
     {
       "title": "Amazon versus Walmart – the race for faster delivery",
@@ -448,118 +560,6 @@
       "category": "Economy",
       "published": "2026-12-17T23:22:33+00:00",
       "title_so": "Lutnick ayaa wajahaya wicitaanno lagu doonayo inuu shaqada isaga tago maadaama uu diiday eedeynta Nvidia chip ku tahriibinta dhageysiga dabka"
-    },
-    {
-      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-      "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-17T22:59:41+00:00",
-      "title_so": "Xogta Macmiilka Ledger-ka ayaa mar kale la soo bandhigay, Waqtigan iyada oo loo marayo Iibiyaha Shaqeeyaha Wallet Wallet"
-    },
-    {
-      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-      "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-17T22:41:13+00:00",
-      "title_so": "Block-ga Jack Dorsey si uu u bixiyo ku dhawaad ​​1 bilyan oo doollar"
-    },
-    {
-      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-      "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-17T22:02:28+00:00",
-      "title_so": "Rikoorka haakarisyada Waqooyiga Kuuriya ee $ 8B, AI IPOs waxay ku dhufan karaan crypto: Asia Express"
-    },
-    {
-      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-      "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-17T21:47:02+00:00",
-      "title_so": "Lacag-dhisaha App-ka-dhisaha si uu u bixiyo $1 bilyan si loo xalliyo xad-gudubyada Xeerka Sirta Bangiga"
-    },
-    {
-      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-      "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-17T21:44:08+00:00",
-      "title_so": "Saldhiggu waxa uu samaysaa kooxda ammaanka tirada ee Coinbase, Ledger iyo Uniswap"
-    },
-    {
-      "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
-      "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-17T21:35:52+00:00",
-      "title_so": "Guddiga Senate-ka ayaa ku hanjabay inay ku qasbi doonaan guddoomiyaha guddiga Nvidia inuu ka markhaati furo AI Chip Dhoofinta Shiinaha"
-    },
-    {
-      "title": "Japan’s megabanks near stablecoin trading approval: Report",
-      "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-17T20:55:43+00:00",
-      "title_so": "Bangiyada Japan ee ku dhow oggolaanshaha ganacsiga ee stablecoin: Warbixin"
-    },
-    {
-      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-17T20:47:12+00:00",
-      "title_so": "House of Lords waa lagu baabi'in doonaa qorshaha 10-sano ee Burnham iyadoo Palace ay raadineyso dammaanad tafaasiil ah"
-    },
-    {
-      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-17T20:44:33+00:00",
-      "title_so": "UBS waxay ku biirtay tartanka kaydka stockcoin oo leh sanduuq cusub, waxayna qorshaynaysaa saamiyo la calaamadeeyay 2027"
-    },
-    {
-      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-      "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-17T20:05:41+00:00",
-      "title_so": "Bitcoin's Mercado ee Brazil ayaa dib u furay ka bixista Crypto lix toddobaad kadib jabsiga"
-    },
-    {
-      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-      "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-17T20:05:06+00:00",
-      "title_so": "S&P waxay ku qiimeeyeen Ethereum khatarta ugu yar ee amaahda DeFi, ka hor Solana iyo Base"
-    },
-    {
-      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-      "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-17T18:46:03+00:00",
-      "title_so": "SEC-du kaliya way barakeysan tahay DeFi Amaahinta-Adoon Qorin Sharci"
-    },
-    {
-      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-      "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-17T18:01:58+00:00",
-      "title_so": "Seeraar Bounces Laakiin Tusaha Cabsida ayaa Jooga Hooseysa: Miyuu Laba Jibaaran Sameeyay Hoosta?"
-    },
-    {
-      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-      "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-17T18:00:00+00:00",
-      "title_so": "Saldhigga Coinbase's wuxuu qorayaa Aave, Uniswap iyo 31 kale si ay isugu diyaariyaan hanjabaadaha tirada"
     }
   ]
 }
