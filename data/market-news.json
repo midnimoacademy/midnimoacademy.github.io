@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T19:23:32.373017+00:00",
+  "updated_at": "2026-12-21T00:28:56.941261+00:00",
   "items": [
+    {
+      "title": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
+      "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-21T00:22:02+00:00",
+      "title_so": "Adam Back ayaa bartiisa twitterka ku soo qoray Satoshi oo dhaqaajinaya bitcoin-kiisa ayaa kicisay mala-awaalka Axadda"
+    },
+    {
+      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-20T22:21:27+00:00",
+      "title_so": "Senatka Mareykanka wuxuu xaqiijinayaa SEC, CFTC magacaabista kuwaas oo dhihi doona xeerarka crypto"
+    },
     {
       "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
       "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -544,22 +560,6 @@
       "category": "Crypto",
       "published": "2026-12-17T18:00:00+00:00",
       "title_so": "Saldhigga Coinbase's wuxuu qorayaa Aave, Uniswap iyo 31 kale si ay isugu diyaariyaan hanjabaadaha tirada"
-    },
-    {
-      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-17T17:26:57+00:00",
-      "title_so": "Guriyeynta, caafimaadka iyo daryeelka: Weriyeyaasha BBC-da oo ku saabsan waxa qorshaha PM uu adiga kuu yahay"
-    },
-    {
-      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-      "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-17T17:06:05+00:00",
-      "title_so": "Waalidka Kraken ayaa daaha ka qaaday hab cusub oo ay ugu gadan karaan shirkado gaar loo leeyahay ka hor intaysan IPO noqon"
     }
   ]
 }
