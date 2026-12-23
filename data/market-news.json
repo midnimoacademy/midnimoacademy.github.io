@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-23T01:28:13.414077+00:00",
+  "updated_at": "2026-12-23T10:21:47.122814+00:00",
   "items": [
+    {
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-23T09:57:01+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-23T09:38:14+00:00",
+      "title_so": null
+    },
+    {
+      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-23T09:00:17+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-23T06:43:02+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+      "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-23T06:02:31+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-23T05:57:22+00:00",
+      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
+    },
+    {
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-23T05:21:39+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-23T04:07:23+00:00",
+      "title_so": null
+    },
+    {
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-23T03:03:02+00:00",
+      "title_so": null
+    },
     {
       "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
       "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -18,20 +90,12 @@
       "title_so": "Waa maxay sababta qiimaha TV-gu u garaacayo sicir-bararka"
     },
     {
-      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
       "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-12-22T23:02:28+00:00",
-      "title_so": "Sarrifka Crypto Paribu wuxuu joojiyaa ka-noqoshada ka dib dhacdada boorsada kulul"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-22T22:41:22+00:00",
-      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
+      "title_so": null
     },
     {
       "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
@@ -174,77 +238,88 @@
       "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
       "source": "Decrypt",
       "category": "Crypto",
-      "published": "2026-12-22T13:06:49+00:00"
+      "published": "2026-12-22T13:06:49+00:00",
+      "title_so": null
     },
     {
       "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
       "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-22T13:00:00+00:00"
+      "published": "2026-12-22T13:00:00+00:00",
+      "title_so": null
     },
     {
       "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
       "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-22T12:58:36+00:00"
+      "published": "2026-12-22T12:58:36+00:00",
+      "title_so": null
     },
     {
       "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
       "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
       "source": "Decrypt",
       "category": "Crypto",
-      "published": "2026-12-22T12:56:57+00:00"
+      "published": "2026-12-22T12:56:57+00:00",
+      "title_so": null
     },
     {
       "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
       "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-22T12:23:21+00:00"
+      "published": "2026-12-22T12:23:21+00:00",
+      "title_so": null
     },
     {
       "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
       "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-22T12:21:50+00:00"
+      "published": "2026-12-22T12:21:50+00:00",
+      "title_so": null
     },
     {
       "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
       "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-22T12:01:57+00:00"
+      "published": "2026-12-22T12:01:57+00:00",
+      "title_so": null
     },
     {
       "title": "Roblox sued for 'empty promises' over child safety",
       "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-22T11:56:42+00:00"
+      "published": "2026-12-22T11:56:42+00:00",
+      "title_so": null
     },
     {
       "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
       "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-22T11:55:12+00:00"
+      "published": "2026-12-22T11:55:12+00:00",
+      "title_so": null
     },
     {
       "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
       "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-22T11:40:44+00:00"
+      "published": "2026-12-22T11:40:44+00:00",
+      "title_so": null
     },
     {
       "title": "Eclipse announces wind-down 2 years after mainnet launch",
       "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-22T10:53:12+00:00"
+      "published": "2026-12-22T10:53:12+00:00",
+      "title_so": null
     },
     {
       "title": "UK government borrows less than expected in November",
@@ -342,14 +417,6 @@
       "title_so": "Iibsadaha hore ee Ethereum wuxuu u rogaa $ 31,600 $ 155 milyan, wuxuu guuraa ETH lix sano ka dib"
     },
     {
-      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-22T05:21:53+00:00",
-      "title_so": "Seeraar waxay ku dhowdahay $45,500 iyadoo kaydka Chip ee Aasiya ay ku dul simbiriirixanayso xannibaadaha Shiinaha ee cusub"
-    },
-    {
       "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
       "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -414,52 +481,12 @@
       "title_so": "OpenAI waxay xidhaysaa moodalka AI ka dib markii ay u abuurtay duni maskaxeed 'aroos'"
     },
     {
-      "title": "US Congress passes bill to ban prediction market bets on war, death",
-      "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-21T21:40:33+00:00",
-      "title_so": "Congress-ka Mareykanka ayaa ansixiyay sharciga lagu mamnuucayo saadaasha suuqa ee dagaalka iyo dhimashada"
-    },
-    {
-      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
-      "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-21T21:00:29+00:00",
-      "title_so": "Moodooyinka AI waxay shaki galiyeen lacag-bixinnada wakiillada ah ee helaya soo jiidashada 2027"
-    },
-    {
-      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-      "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-21T20:52:58+00:00",
-      "title_so": "Suuqyada saadaasha waxa ay Congress-ka ka helayaan biilka ugu horeeya ee siyaasada Maraykanka, waana mamnuucida sharadka dhimashada"
-    },
-    {
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
       "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
       "published": "2026-12-21T20:46:23+00:00",
       "title_so": "Madaxa Microsoft wuxuu ku baaqayaa 'canshuurta weligeed sii kordheysa' ee ay abuureen moodallo cusub oo AI ah"
-    },
-    {
-      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-      "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-21T20:38:35+00:00",
-      "title_so": "JPMorgan waxay u fidisaa adeegyada deebaajiga ee blockchain deymaha Japan: Warbixin"
-    },
-    {
-      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-      "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-21T20:34:32+00:00",
-      "title_so": "SEC waxay meesha ka saartay 20-sano jir qaanuunka ganacsiga saamiyada Wall Street, albaabka u furaya suuqyada blockchain"
     },
     {
       "title": "Top 10 Best-Performing Crypto Assets of 2026",
@@ -528,22 +555,6 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-12-21T09:50:01+00:00"
-    },
-    {
-      "title": "Controversial park homes fee could be scrapped",
-      "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-21T05:59:06+00:00",
-      "title_so": "Kharashka guryaha baarkinnada ee muranka dhaliyay waa la tirtiri karaa"
-    },
-    {
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-21T00:43:14+00:00",
-      "title_so": "Hayso calaamadaha oo si toos ah u iibi - sida lacag looga sameeyo hadiyadaha kirismaska ​​ee aan la rabin"
     }
   ]
 }
