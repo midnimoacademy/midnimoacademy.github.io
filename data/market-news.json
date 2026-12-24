@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-23T19:05:59.710963+00:00",
+  "updated_at": "2026-12-24T01:32:11.870159+00:00",
   "items": [
+    {
+      "title": "US-China trade truce extended by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-24T00:39:29+00:00",
+      "title_so": null
+    },
+    {
+      "title": "5 unsettling ways AI could change privacy forever",
+      "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-24T00:20:48+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-23T21:19:00+00:00",
+      "title_so": null
+    },
+    {
+      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+      "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-23T21:01:03+00:00",
+      "title_so": null
+    },
+    {
+      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-23T20:01:02+00:00",
+      "title_so": null
+    },
     {
       "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
       "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -58,12 +98,12 @@
       "title_so": "Daqiiqada Subaxda: Claude wuxuu ugu yeeray Zcash 'Cryptography-kii ugu casrisanaa abid'"
     },
     {
-      "title": "Live updates: Bitcoin slips below $47,000 as inflation data points to more rate hikes",
+      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
       "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-23T12:56:21+00:00",
-      "title_so": "Cusbooneysiinta tooska ah: Bitcoin ayaa ka hooseysa $47,000 iyadoo xogta sicir-bararka ay tilmaameyso sare u kac badan"
+      "title_so": null
     },
     {
       "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
@@ -166,49 +206,56 @@
       "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-23T09:38:14+00:00"
+      "published": "2026-12-23T09:38:14+00:00",
+      "title_so": null
     },
     {
       "title": "China takes another swing at Bitcoin mining, this time targets rig production",
       "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-23T09:00:17+00:00"
+      "published": "2026-12-23T09:00:17+00:00",
+      "title_so": null
     },
     {
       "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
       "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-23T06:43:02+00:00"
+      "published": "2026-12-23T06:43:02+00:00",
+      "title_so": null
     },
     {
       "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
       "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-23T06:02:31+00:00"
+      "published": "2026-12-23T06:02:31+00:00",
+      "title_so": null
     },
     {
       "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
       "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-23T05:21:39+00:00"
+      "published": "2026-12-23T05:21:39+00:00",
+      "title_so": null
     },
     {
       "title": "Governments take services offline as AI hackers threaten Christmas",
       "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-23T04:07:23+00:00"
+      "published": "2026-12-23T04:07:23+00:00",
+      "title_so": null
     },
     {
       "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
       "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-23T03:03:02+00:00"
+      "published": "2026-12-23T03:03:02+00:00",
+      "title_so": null
     },
     {
       "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
@@ -231,7 +278,8 @@
       "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-22T23:02:28+00:00"
+      "published": "2026-12-22T23:02:28+00:00",
+      "title_so": null
     },
     {
       "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
@@ -374,49 +422,48 @@
       "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
       "source": "Decrypt",
       "category": "Crypto",
-      "published": "2026-12-22T13:06:49+00:00"
+      "published": "2026-12-22T13:06:49+00:00",
+      "title_so": null
     },
     {
       "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
       "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-22T13:00:00+00:00"
+      "published": "2026-12-22T13:00:00+00:00",
+      "title_so": null
     },
     {
       "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
       "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-22T12:58:36+00:00"
+      "published": "2026-12-22T12:58:36+00:00",
+      "title_so": null
     },
     {
       "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
       "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
       "source": "Decrypt",
       "category": "Crypto",
-      "published": "2026-12-22T12:56:57+00:00"
+      "published": "2026-12-22T12:56:57+00:00",
+      "title_so": null
     },
     {
       "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
       "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-22T12:23:21+00:00"
+      "published": "2026-12-22T12:23:21+00:00",
+      "title_so": null
     },
     {
       "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
       "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-22T12:21:50+00:00"
-    },
-    {
-      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-      "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-22T12:01:57+00:00"
+      "published": "2026-12-22T12:21:50+00:00",
+      "title_so": null
     },
     {
       "title": "Roblox sued for 'empty promises' over child safety",
@@ -431,13 +478,6 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-22T11:55:12+00:00"
-    },
-    {
-      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-      "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-22T11:40:44+00:00"
     },
     {
       "title": "UK government borrows less than expected in November",
@@ -518,30 +558,6 @@
       "category": "Economy",
       "published": "2026-12-21T22:46:57+00:00",
       "title_so": "OpenAI waxay xidhaysaa moodalka AI ka dib markii ay u abuurtay duni maskaxeed 'aroos'"
-    },
-    {
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-21T20:46:23+00:00",
-      "title_so": "Madaxa Microsoft wuxuu ku baaqayaa 'canshuurta weligeed sii kordheysa' ee ay abuureen moodallo cusub oo AI ah"
-    },
-    {
-      "title": "Top 10 Best-Performing Crypto Assets of 2026",
-      "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-21T19:01:03+00:00",
-      "title_so": "10-ka Hanti ee ugu Waxqabadka Wacan ee Crypto 2026"
-    },
-    {
-      "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-      "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-21T17:01:03+00:00",
-      "title_so": "Decrypt's Person of the Year 2026: Jensen Huang, ninka warshadaha AI ma awoodo inuu lumiyo"
     }
   ]
 }
