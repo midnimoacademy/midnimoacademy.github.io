@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-24T18:53:53.590992+00:00",
+  "updated_at": "2026-12-25T01:25:18.128485+00:00",
   "items": [
+    {
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-24T19:16:27+00:00",
+      "title_so": null
+    },
     {
       "title": "The Best AI Large Language Models of 2026",
       "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
@@ -90,7 +98,7 @@
       "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
     },
     {
-      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
       "source": "CoinDesk",
       "category": "Crypto",
@@ -552,14 +560,6 @@
       "category": "Economy",
       "published": "2026-12-22T11:56:42+00:00",
       "title_so": null
-    },
-    {
-      "title": "UK government borrows less than expected in November",
-      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-22T10:32:49+00:00",
-      "title_so": "Dawladda UK waxay amaahday wax ka yar intii la filayey bisha November"
     }
   ]
 }
