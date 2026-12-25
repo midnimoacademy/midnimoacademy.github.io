@@ -1,6 +1,110 @@
 {
-  "updated_at": "2026-12-25T10:45:30.446184+00:00",
+  "updated_at": "2026-12-25T18:48:02.491132+00:00",
   "items": [
+    {
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-25T18:01:02+00:00",
+      "title_so": "10-ka Mashruuc ee Crypto-ga ugu-sarreeya ee 2026"
+    },
+    {
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-25T18:00:00+00:00",
+      "title_so": "Bitcoin waxa ay noqotay mid guud, laakiin ma sii ahaan kartaa mid kacaan ah?"
+    },
+    {
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-25T17:00:00+00:00",
+      "title_so": "Gudaha Venice, bitcoin horjooge Erik Voorhees '$ 1 shirkad gaar ah oo AI ah"
+    },
+    {
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-25T16:04:58+00:00",
+      "title_so": "Bitcoin waxay garaacdaa $50K, laakiin Glassnode wuxuu ka digayaa in hoose ee suuqa aanu ku jirin"
+    },
+    {
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-25T16:01:04+00:00",
+      "title_so": "Sannadka ee Amniga AI 2026: Mashiinnada waxay bilaabaan inay iskood u jabsadaan"
+    },
+    {
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-25T15:00:00+00:00",
+      "title_so": "Waa waqtigii la cusboonaysiin lahaa qeexitaannada bakhaarka-qiimaha ee da'da AI iyo jabsiga"
+    },
+    {
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-25T14:24:30+00:00",
+      "title_so": "Coinbase wuxuu ka faa'iidaystay in ka badan $80 milyan iyada oo loo marayo cayayaanka habaynta dhigaalka"
+    },
+    {
+      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+      "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-25T14:01:03+00:00",
+      "title_so": "Sanadka Dogecoin 2026: DOGE wuxuu helay shaambada Wall Street-iyo garab qabow"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-25T13:33:38+00:00",
+      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
+    },
+    {
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-25T13:31:41+00:00",
+      "title_so": "Coinbase wuxuu xaqiijinayaa ka faa'iidaysiga kirismaska ​​​​, ayaa yidhi isticmaaluhu wuxuu maalgeliyaa badbaado"
+    },
+    {
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-25T13:00:00+00:00",
+      "title_so": "SEC waxay jebinaysaa caqabadaha u dhexeeya Wall Street iyo crypto"
+    },
+    {
+      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+      "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-25T12:30:00+00:00",
+      "title_so": "Shirkadda weyn ee bangiyada Ruushka ee Sberbank ayaa u soo bandhigtay dhammaan macaamiisha ganacsiga bitcoin"
+    },
+    {
+      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+      "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-25T11:30:00+00:00",
+      "title_so": "Ripple waxay soo bandhigtay kor u qaadida amniga tirada ee XRP iyadoo la raacayo bartilmaameedka codbixinta ee Maarso 2027"
+    },
     {
       "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -34,20 +138,12 @@
       "title_so": "Shiinuhu wuxuu u dhaqaaqay inuu mamnuuco dhismaha, iibinta iyo xitaa kaydinta mashiinada macdanta bitcoin"
     },
     {
-      "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
       "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-25T06:12:21+00:00",
-      "title_so": "Seeraar ayaa kor u dhaaftay $50,000 iyada oo salida saliidda iyo kaydka tignoolajiyada ay soo boodayaan"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-25T06:00:00+00:00",
-      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
+      "title_so": "Bitcoin ayaa kor u dhaaftay $50,000 ganacsiga kirismaska ​​iyadoo khatartu ay fududayso"
     },
     {
       "title": "6 of the biggest crypto security questions this year",
@@ -362,14 +458,6 @@
       "title_so": "Ethereum waxay dib u soo celisaa PQ Orbit si loo cusboonaysiiyo is-afgarad-kuwa ka dambeeya"
     },
     {
-      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-      "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-23T12:09:01+00:00",
-      "title_so": "XRP waxay ku dhacdaa 19% bil gudaheed iyadoo iibiyeyaashu ay gacanta sare ku hayaan Binance"
-    },
-    {
       "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
       "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -386,28 +474,12 @@
       "title_so": "Boqortooyadda Imaaraatka ayaa 49% ka bixisay saamigii dhaqaalaha xorriyadda adduunka ee uu Trump taageeray"
     },
     {
-      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-      "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-23T11:05:30+00:00",
-      "title_so": "Ganacsatada Bitcoin waxay ku dheggan yihiin xayndaab ilaa $35,000 iyadoo $10.6 bilyan uu dhacayo."
-    },
-    {
       "title": "How to survive a merry little crypto interrogation this Christmas",
       "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-12-23T11:00:00+00:00",
       "title_so": "Sida looga badbaado su'aalo yar oo farxad leh oo crypto Christmas-kan"
-    },
-    {
-      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-      "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-23T10:44:56+00:00",
-      "title_so": "Kooxda shaqada ee Faransiisku waxay rabeen in Paris ay noqoto xarun kayd ah oo calaamadaysan marka la gaadho 2030"
     },
     {
       "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
@@ -426,46 +498,6 @@
       "title_so": "Waa maxay sababta kontaroolada cusub ee US ay u noqon doonaan dhamaantood laakiin aan macquul ahayn in la dhaqan geliyo"
     },
     {
-      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-      "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-23T09:38:14+00:00",
-      "title_so": "Bitcoin ayaa faa'iido u leh ka dib isu soo baxa ilaa $49K ee dib u eegista tirada Anthropic"
-    },
-    {
-      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
-      "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-23T09:00:17+00:00",
-      "title_so": "Shiinuhu wuxuu qaadaa wareeg kale oo ku saabsan macdanta Bitcoin, waqtigan wuxuu bartilmaameedsadaa wax soo saarka rig"
-    },
-    {
-      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-      "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-23T06:43:02+00:00",
-      "title_so": "Gudaha dib u eegista Claude ee difaacyada tirada bitcoin iyo daldaloolada ay heshay"
-    },
-    {
-      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-      "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-23T06:02:31+00:00",
-      "title_so": "Qorshaha Ethereum ee ah inuu ku noolaado kombuyuutarrada quantum-ka ayaa doorbidaya saamileyaasha ETH ee ugu weyn"
-    },
-    {
-      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-      "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-23T05:21:39+00:00",
-      "title_so": "Zcash wuxuu ka sarreeyaa bitcoin boodboodka ugu dambeeyay ee crypto. Taasi waa kala bar sheekada."
-    },
-    {
       "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
       "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -480,14 +512,6 @@
       "category": "Economy",
       "published": "2026-12-23T00:01:37+00:00",
       "title_so": "Waa maxay sababta qiimaha TV-gu u garaacayo sicir-bararka"
-    },
-    {
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-22T22:04:29+00:00",
-      "title_so": "Bitcoin waxay u booddaa $48,000 maadaama Anthropic's Claude uu leeyahay waxyaabo wanaagsan oo uu ku sheego kor u qaadida xog-ururinta"
     },
     {
       "title": "Five of the Best-Performing Crypto Stocks of 2026",
@@ -536,27 +560,6 @@
       "category": "Economy",
       "published": "2026-12-22T14:38:28+00:00",
       "title_so": "Shiinaha iyo Midowga Yurub ayaa dhaleeceeyay tallaabada Mareykanka ee lagu xakameynayo dhoofinta chip AI"
-    },
-    {
-      "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
-      "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-22T13:06:49+00:00"
-    },
-    {
-      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-      "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-22T12:56:57+00:00"
-    },
-    {
-      "title": "Roblox sued for 'empty promises' over child safety",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-22T11:56:42+00:00"
     }
   ]
 }
