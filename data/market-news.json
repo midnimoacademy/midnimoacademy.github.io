@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T01:17:41.014416+00:00",
+  "updated_at": "2026-12-26T10:14:33.077119+00:00",
   "items": [
+    {
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-26T09:50:53+00:00",
+      "title_so": "Hayso calaamadaha oo si toos ah u iibi - sida lacag looga sameeyo hadiyadaha kirismaska ​​ee aan la rabin"
+    },
+    {
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-26T02:00:00+00:00",
+      "title_so": "Shirkadda korontada ee ugu weyn Japan waxay iibisay ganacsigeeda macdanta bitcoin. Onsen waxay siin kartaa nolol labaad."
+    },
     {
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
       "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -434,14 +450,6 @@
       "title_so": "Daqiiqada Subaxda: Claude wuxuu ugu yeeray Zcash 'Cryptography-kii ugu casrisanaa abid'"
     },
     {
-      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-      "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-23T12:56:21+00:00",
-      "title_so": "Cusboonaysiinta tooska ah: Bitcoin waxay dib ugu noqotaa $47,000 iyadoo xogta sicir-bararka ay tilmaamayso sare u kac badan"
-    },
-    {
       "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
       "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -552,14 +560,6 @@
       "category": "Crypto",
       "published": "2026-12-22T15:18:13+00:00",
       "title_so": "'Leverage Kama Tagin Suuqa' iyadoo Seeraar ay ku dhowdahay $45k"
-    },
-    {
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-22T15:02:11+00:00",
-      "title_so": "Iibinta khudradda 1p supermarket-ka waxay keentaa cadho beeralayda"
     }
   ]
 }
