@@ -1,13 +1,29 @@
 {
-  "updated_at": "2026-12-26T17:43:26.974365+00:00",
+  "updated_at": "2026-12-26T21:59:34.411361+00:00",
   "items": [
+    {
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-26T18:08:04+00:00",
+      "title_so": "Iibka maalinta Boxing Day hoos ayuu u dhacay 11% sanadkiiba"
+    },
+    {
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-26T18:00:00+00:00",
+      "title_so": "Xeerka Crypto US: Sannadka dib u eegista iyo waxa la isku hayo 2027"
+    },
     {
       "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
       "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-26T17:30:00+00:00",
-      "title_so": null
+      "title_so": "Sumcada 'Santa Rally' ee Bitcoin inta badan waa khuraafaad, dib u eegis 11 sano ah ayaa lagu ogaaday."
     },
     {
       "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
@@ -15,15 +31,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-12-26T17:01:03+00:00",
-      "title_so": null
-    },
-    {
-      "title": "Boxing Day sales off to steady start, early data suggests",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-26T16:51:44+00:00",
-      "title_so": null
+      "title_so": "Sanadka XRP 2026: Ripple wuxuu noqday bangi iyadoo XRP ay ka hooseyso $1"
     },
     {
       "title": "Every AI Tool You Need in 2027",
@@ -31,7 +39,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-12-26T15:01:03+00:00",
-      "title_so": null
+      "title_so": "Qalab kasta oo AI ah oo aad u baahan tahay 2027"
     },
     {
       "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
@@ -39,7 +47,7 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-26T12:30:00+00:00",
-      "title_so": null
+      "title_so": "Moodooyinka AI ee loo dhisay in lagu soo qabto dambiilayaasha bitcoin waxay si aad uga fiican yihiin warqadda"
     },
     {
       "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
@@ -47,7 +55,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-12-26T12:00:00+00:00",
-      "title_so": null
+      "title_so": "Diiwaanka EU-da ee MiCA crypto wuxuu muujinayaa dildilaacyo 2 sano kadib faafinta"
     },
     {
       "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -504,14 +512,6 @@
       "category": "Economy",
       "published": "2026-12-23T12:36:17+00:00",
       "title_so": "Wakiilada AI ee gudaha Anthropic waxay khiyaami karaan kontaroolada badbaadada, warbixintu waxay leedahay"
-    },
-    {
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-23T12:30:44+00:00",
-      "title_so": "Ethereum waxay dib u soo celisaa PQ Orbit si loo cusboonaysiiyo is-afgarad-kuwa ka dambeeya"
     },
     {
       "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
