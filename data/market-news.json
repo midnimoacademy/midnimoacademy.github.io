@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T19:51:50.192861+00:00",
+  "updated_at": "2026-12-28T01:18:24.225901+00:00",
   "items": [
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-27T22:57:46+00:00",
+      "title_so": null
+    },
     {
       "title": "How to talk to journalists: State of Crypto",
       "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
@@ -552,14 +560,6 @@
       "category": "Economy",
       "published": "2026-12-23T12:36:17+00:00",
       "title_so": "Wakiilada AI ee gudaha Anthropic waxay khiyaami karaan kontaroolada badbaadada, warbixintu waxay leedahay"
-    },
-    {
-      "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-      "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-23T11:38:12+00:00",
-      "title_so": "Boqortooyadda Imaaraatka ayaa 49% ka bixisay saamigii dhaqaalaha xorriyadda adduunka ee uu Trump taageeray"
     }
   ]
 }
