@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-29T23:45:29.836943+00:00",
+  "updated_at": "2026-12-30T06:45:02.655400+00:00",
   "items": [
+    {
+      "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+      "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-30T06:01:00+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-30T06:00:00+00:00",
+      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
+    },
+    {
+      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+      "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-30T05:47:16+00:00",
+      "title_so": null
+    },
+    {
+      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-30T05:04:37+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-30T04:50:01+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-30T03:58:16+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-30T03:43:45+00:00",
+      "title_so": null
+    },
+    {
+      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+      "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-30T01:54:18+00:00",
+      "title_so": null
+    },
+    {
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2026-12-30T01:40:10+00:00",
+      "title_so": null
+    },
     {
       "title": "21Shares to shutter 9 US crypto ETFs in January",
       "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -8,14 +80,6 @@
       "category": "Crypto",
       "published": "2026-12-29T23:02:40+00:00",
       "title_so": "21Shares si ay u xirto 9 US crypto ETF bisha Janaayo"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-29T22:19:46+00:00",
-      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
     },
     {
       "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
@@ -354,22 +418,6 @@
       "title_so": "Shiinuhu Wuxuu Qaadaa Talaabadii Ugu Horaysay Ee Uu Ku Xaaqayo Sharciga AI isagoo wata Sharciyo Badbaadada iyo Masuuliyadda Cusub"
     },
     {
-      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-28T19:40:06+00:00",
-      "title_so": "Ethereum L2 HPP si ay u xidho mainnet, u haajiraan Saldhig"
-    },
-    {
-      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-28T19:17:10+00:00",
-      "title_so": "Dahabku wuxuu wajahayaa sanadka ugu xun tan iyo 2013, Bitcoin waxay u hiilisaa khasaaraha sanadlaha ah ee gadaal-ilaa-dambe"
-    },
-    {
       "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
       "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
       "source": "Decrypt",
@@ -450,38 +498,6 @@
       "title_so": "Trump ayaa sheegay in uusan saxiixi doonin biilka xaddidaya dhoofinta chip AI"
     },
     {
-      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-      "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-28T07:54:30+00:00",
-      "title_so": "Mareykanka oo weerar militari ku qaaday Cuba. Bitcoin iyo dhibicda dahabka"
-    },
-    {
-      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
-      "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-28T07:07:51+00:00",
-      "title_so": "Trump wuxuu magacaabay cadawga ugu khatarta badan Ameerika, waana isla kii hore ee bitcoiners ay la dagaallameen"
-    },
-    {
-      "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-      "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-28T05:31:28+00:00",
-      "title_so": "Waxay ku dhowdahay 2027, iyo dibida XRP wali ma xallin dhibaatada 2017"
-    },
-    {
-      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-28T05:08:50+00:00",
-      "title_so": "Dhibaatada macdanta Bitcoin ayaa madax u ah hoos u dhac sanadeedkeedii ugu horreeyay tan iyo markii la bilaabay 2009"
-    },
-    {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -544,22 +560,6 @@
       "category": "Crypto",
       "published": "2026-12-26T17:01:03+00:00",
       "title_so": "Sanadka XRP 2026: Ripple wuxuu noqday bangi iyadoo XRP ay ka hooseyso $1"
-    },
-    {
-      "title": "Every AI Tool You Need in 2027",
-      "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-26T15:01:03+00:00",
-      "title_so": "Qalab kasta oo AI ah oo aad u baahan tahay 2027"
-    },
-    {
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-26T09:50:53+00:00",
-      "title_so": "Hayso calaamadaha oo si toos ah u iibi - sida lacag looga sameeyo hadiyadaha kirismaska ​​ee aan la rabin"
     }
   ]
 }
