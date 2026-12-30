@@ -1,13 +1,69 @@
 {
-  "updated_at": "2026-12-30T20:04:00.010357+00:00",
+  "updated_at": "2026-12-30T23:44:09.297131+00:00",
   "items": [
+    {
+      "title": "US agencies name cryptographic algorithms at risk from AI advances",
+      "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-30T23:26:58+00:00",
+      "title_so": "Hay'adaha Maraykanku waxay magacaabeen algorithms-yada khatarta ah ee horumarka AI"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-30T22:19:54+00:00",
+      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
+    },
+    {
+      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-30T22:11:27+00:00",
+      "title_so": "Trump wuxuu saxiixay sharci mamnuucaya dagaalka, dhimashada dhimashada suuqyada saadaasha Mareykanka: Warbixin"
+    },
+    {
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-30T21:46:13+00:00",
+      "title_so": "Saraakiisha Fed waxay sabbeeyaan sicirka sare u kaca iyadoo horumarka sicir-bararka uu istaago"
+    },
+    {
+      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+      "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-30T21:43:03+00:00",
+      "title_so": "'Heshiiska qallafsan' oo la arkayo iyadoo horumariyeyaasha Bitcoin ay cusbooneysiinayaan soo jeedinta cusboonaysiinta quantum-ka hore ee Waystone"
+    },
+    {
+      "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+      "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+      "source": "Decrypt",
+      "category": "Crypto",
+      "published": "2026-12-30T20:56:52+00:00",
+      "title_so": "Madaxa AI ee Meta ayaa raaligelin bixiyay ka dib markii maqalka la sii daayay uu shaaca ka qaaday waxa uu u malaynayo shaqaalaha bini'aadamka"
+    },
+    {
+      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+      "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "published": "2026-12-30T20:04:25+00:00",
+      "title_so": "Zcash wuxuu ku dhow yahay $ 1K, oo madax u ah faa'iidooyinka sanadlaha ah ee gadaal-u-celinta inkastoo crypto hoos u dhaca"
+    },
     {
       "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
       "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-12-30T19:38:27+00:00",
-      "title_so": null
+      "title_so": "New York waxay dib-u-habayn ku samaysay xeerarka xasilloonida ka hor inta aan la bixin Xeerka GENIUS"
     },
     {
       "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
@@ -15,7 +71,7 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-30T19:32:04+00:00",
-      "title_so": null
+      "title_so": "Daqiiqadaha FOMC waxay muujinayaan in Fed uu si buuxda u socdo; Nasdaq waxay u degtaa fadhi hoose"
     },
     {
       "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
@@ -23,7 +79,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-12-30T19:09:45+00:00",
-      "title_so": null
+      "title_so": "Cilmi-baaraha Ethereum wuxuu sheeganayaa horumarinta AI taasoo wiiqi karta amniga jeebka crypto"
     },
     {
       "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
@@ -31,7 +87,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-12-30T18:46:04+00:00",
-      "title_so": null
+      "title_so": "Isticmaale GitHub oo qarsoodi ah ayaa laga yaabaa inuu xalliyo mid ka mid ah dhibaatooyinka Xisaabta ee ugu weyn Claude"
     },
     {
       "title": "Bittensor co-founder pledges to repay users after $39M hack",
@@ -39,7 +95,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-12-30T18:25:50+00:00",
-      "title_so": null
+      "title_so": "Aasaasaha Bittensor wuxuu ballan qaaday inuu dib u celin doono isticmaalayaasha ka dib $39M la jabsaday"
     },
     {
       "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -47,7 +103,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-12-30T17:46:32+00:00",
-      "title_so": null
+      "title_so": "Shirkadda SpaceX ayaa hoos u dhacday ka dib markii Injineerada Musk lagu qabtay si qarsoodi ah iyagoo isticmaalaya Claude si ay u tababaraan Grok"
     },
     {
       "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
@@ -55,7 +111,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-12-30T17:01:02+00:00",
-      "title_so": null
+      "title_so": "21Shares waxay xidhaysaa Dogecoin, Ethereum iyo Solana ETFs"
     },
     {
       "title": "New York says new stablecoin regime meets GENIUS Act standards",
@@ -63,7 +119,7 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-30T16:47:55+00:00",
-      "title_so": null
+      "title_so": "New York waxay sheegtay in nidaamka cusub ee stablecoin uu la kulmayo heerarka Xeerka GENIUS"
     },
     {
       "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
@@ -71,7 +127,7 @@
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-12-30T16:36:58+00:00",
-      "title_so": null
+      "title_so": "Coinbase waxay xaqiijisay jabsiga maalinta Kirismaska ​​​​ay ku kacday $87.5 milyan, waxay ku eedaysay Solana Deposit Bug ee Software-keeda"
     },
     {
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
@@ -79,7 +135,7 @@
       "source": "BBC Business",
       "category": "Economy",
       "published": "2026-12-30T16:27:31+00:00",
-      "title_so": null
+      "title_so": "Maamulaha mulkiilaha Gucci ayaa raaligelin bixiyay ka dib markii uu sheegay inay 'caano' maalgaliyeen sida lo'da"
     },
     {
       "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
@@ -87,7 +143,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-12-30T16:21:32+00:00",
-      "title_so": null
+      "title_so": "Waa maxay sababta Coinbase ay ugu baahan karto guri nadiifin cusub oo loogu talagalay Bitcoin weligeed ah"
     },
     {
       "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
@@ -95,7 +151,7 @@
       "source": "Cointelegraph",
       "category": "Crypto",
       "published": "2026-12-30T15:59:01+00:00",
-      "title_so": null
+      "title_so": "Qiimaha Bitcoin wuxuu tijaabiyaa $49K sida suuqyadu u xoojiyaan daqiiqadaha Fed"
     },
     {
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
@@ -103,7 +159,7 @@
       "source": "BBC Business",
       "category": "Economy",
       "published": "2026-12-30T15:32:19+00:00",
-      "title_so": null
+      "title_so": "Madaxa Meta AI ayaa raaligelin ka bixiyay adeegsiga aflagaadada oo uu bini'aadanka ugu yeeray 'nacas' maqal la soo bandhigay"
     },
     {
       "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
@@ -111,63 +167,49 @@
       "source": "CoinDesk",
       "category": "Crypto",
       "published": "2026-12-30T15:11:40+00:00",
-      "title_so": null
+      "title_so": "Coinbase ayaa sheegaysa in Solana ay ka danbeyso $87.5 milyan oo la jabsaday lacagaha shirkada"
     },
     {
       "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
       "url": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-30T15:00:53+00:00",
-      "title_so": null
+      "published": "2026-12-30T15:00:53+00:00"
     },
     {
       "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
       "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-30T13:48:57+00:00",
-      "title_so": null
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-30T13:20:30+00:00",
-      "title_so": "Waa kuwan waxa ku dhacay crypto maanta"
+      "published": "2026-12-30T13:48:57+00:00"
     },
     {
       "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
       "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-30T13:07:52+00:00",
-      "title_so": null
+      "published": "2026-12-30T13:07:52+00:00"
     },
     {
       "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
       "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-30T13:03:00+00:00",
-      "title_so": null
+      "published": "2026-12-30T13:03:00+00:00"
     },
     {
       "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
       "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-30T13:01:01+00:00",
-      "title_so": null
+      "published": "2026-12-30T13:01:01+00:00"
     },
     {
       "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
       "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-30T11:55:26+00:00",
-      "title_so": null
+      "published": "2026-12-30T11:55:26+00:00"
     },
     {
       "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
@@ -343,22 +385,6 @@
       "title_so": "Coinbase Hacker waxa loo diyaariyay 19 bilood, waxa uu xaday $87 milyan, falanqeeyayaasha ayaa leh"
     },
     {
-      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-      "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-29T21:25:13+00:00",
-      "title_so": "Dareeyeyaasha BitMart, aasaasaha waxay isku dhacaan wareejinta crypto aan la fasaxin"
-    },
-    {
-      "title": "Ethereum to pause attester slashing amid AI security concerns",
-      "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-29T20:35:54+00:00",
-      "title_so": "Ethereum si ay u joojiso garaacista caddaynta iyada oo ay jirto walaacyada amniga ee AI"
-    },
-    {
       "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
       "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
       "source": "Decrypt",
@@ -391,28 +417,12 @@
       "title_so": "Garsooraha ayaa xannibay oggolaanshaha Maraykanka ee sharadka saamiyada-hal-abuurka ah ee Kalshi, Coinbase iyo Bitnomial"
     },
     {
-      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-      "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-29T19:07:10+00:00",
-      "title_so": "Argentina waxay meesha ka saaraysaa lacagaha crypto ee muwaadinimada iyadoo ay jirto hoos u dhac dhaqaale"
-    },
-    {
       "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
       "url": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
       "source": "Decrypt",
       "category": "Crypto",
       "published": "2026-12-29T18:31:02+00:00",
       "title_so": "Ma u oggolaan lahayd wakiilka AI inuu ka ganacsado adigoon weydiin? Mid ka mid ah Sideed ka mid ah Ingiriisi wuxuu dhahaa Haa"
-    },
-    {
-      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "published": "2026-12-29T17:41:49+00:00",
-      "title_so": "Sarrifka Crypto Brasil Bitcoin ayaa joojisay hawlihii shaqo kadib markii laga shakiyay in la jabsaday $6.7M"
     },
     {
       "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
@@ -437,14 +447,6 @@
       "category": "Economy",
       "published": "2026-12-29T16:18:28+00:00",
       "title_so": "Tafaariiqda qiimo dhimista Poundstretcher oo qarka u saaran maamulka"
-    },
-    {
-      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-      "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-29T15:36:05+00:00",
-      "title_so": "Zcash ayaa daaha ka qaaday cusboonaysiinta 'Hinoki' si ay uga ilaaliso lacagaha gaarka ah kombayutarada quantum"
     },
     {
       "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
@@ -533,14 +535,6 @@
       "category": "Economy",
       "published": "2026-12-28T09:25:52+00:00",
       "title_so": "'Ma ihi cabirka 10!' - Xuquuqdaada inaad soo celiso hadiyadaha kirismaska"
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Economy",
-      "published": "2026-12-28T08:29:23+00:00",
-      "title_so": "Trump ayaa sheegay in uusan saxiixi doonin biilka xaddidaya dhoofinta chip AI"
     }
   ]
 }
