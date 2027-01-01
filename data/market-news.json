@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T23:42:07.605951+00:00",
+  "updated_at": "2027-01-01T07:10:17.228541+00:00",
   "items": [
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Economy",
+      "published": "2027-01-01T04:10:27+00:00",
+      "title_so": "Trump ayaa kor u qaaday canshuuraha baabuurta ee Mareykanka uu ku soo rogay Kanada marka uu sii kordhayo dagaalka ganacsiga"
+    },
     {
       "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
       "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
@@ -174,35 +182,40 @@
       "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-31T04:39:51+00:00"
+      "published": "2026-12-31T04:39:51+00:00",
+      "title_so": "Seeraar ayaa kor u dhaaftay $51,000, ZEC iyo DASH waxay xadaan bandhigga"
     },
     {
       "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
       "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-31T02:14:05+00:00"
+      "published": "2026-12-31T02:14:05+00:00",
+      "title_so": "Bitcoin ayaa si kooban ugu sareysa $51k sida $350M ee surwaalka gaaban ee BTC oo la dareeriyey"
     },
     {
       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-31T01:52:39+00:00"
+      "published": "2026-12-31T01:52:39+00:00",
+      "title_so": "Woolworths waxa ay sheegtay in weerarka internet-ka ay ku kacday Supermarket-ka weyn ee Australia $647m"
     },
     {
       "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
       "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-31T00:07:05+00:00"
+      "published": "2026-12-31T00:07:05+00:00",
+      "title_so": "Kor u kaca kharashka iyo cabsida mugdiga: Gudaha dagaalka lagu ilaalinayo nalka Britain"
     },
     {
       "title": "NSA names cryptographic algorithms at risk from AI advances",
       "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-30T23:26:58+00:00"
+      "published": "2026-12-30T23:26:58+00:00",
+      "title_so": "NSA waxay magacawday algorithms cryptographic ee khatarta uga imanaysa horumarka AI"
     },
     {
       "title": "Trump signs law banning war, death bets on US prediction markets: Report",
@@ -361,98 +374,112 @@
       "url": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-30T15:00:53+00:00"
+      "published": "2026-12-30T15:00:53+00:00",
+      "title_so": "Crypto Long & Short: 10 saadaasha crypto ee 2027 iyo kaarka warbixinta 2026"
     },
     {
       "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
       "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-30T13:48:57+00:00"
+      "published": "2026-12-30T13:48:57+00:00",
+      "title_so": "Aasaasaha Zcash waxa uu hiigsanayaa in uu sameeyo caddaynta sirta ah mid u adkaysata toddobaadyo gudahood"
     },
     {
       "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
       "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-30T13:07:52+00:00"
+      "published": "2026-12-30T13:07:52+00:00",
+      "title_so": "Garsooraha Mareykanka ayaa hakiyay oggolaanshaha saamiyada saamiyada Coinbase iyo Kalshi"
     },
     {
       "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
       "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-30T13:03:00+00:00"
+      "published": "2026-12-30T13:03:00+00:00",
+      "title_so": "Seeraar miyay ka badbaadi lahayd apocalypse zombie? Su'aalo Waaweyn"
     },
     {
       "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
       "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-30T13:01:01+00:00"
+      "published": "2026-12-30T13:01:01+00:00",
+      "title_so": "Aasaasaha Bittensor wuxuu ballan qaaday inuu dib u bixiyo isticmaaleyaasha ka dib markii la sheegay $36 milyan oo TAO la jabsaday"
     },
     {
       "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
       "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-30T11:55:26+00:00"
+      "published": "2026-12-30T11:55:26+00:00",
+      "title_so": "Isweydaarsiga Crypto wuxuu uga digayaa isticmaaleyaasha Yurub ee ganacsiga, xannibaadaha ka bixista maadaama wakhtiga kama dambaysta ah ee cashuurtu ay soo baxayso"
     },
     {
       "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
       "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-30T11:44:23+00:00"
+      "published": "2026-12-30T11:44:23+00:00",
+      "title_so": "Coinbase exec waxay ku xidhaysaa $1B kale ee Bitcoin ee Satoshi Nakamoto"
     },
     {
       "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
       "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
       "source": "Decrypt",
       "category": "Crypto",
-      "published": "2026-12-30T11:01:03+00:00"
+      "published": "2026-12-30T11:01:03+00:00",
+      "title_so": "Sanadka ku jira Crypto ETFs 2026: Wall Street waxay dhistay albaabbo badan iyadoo maalgashadayaashu ay u socdaan ka bixitaan"
     },
     {
       "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
       "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-30T11:00:00+00:00"
+      "published": "2026-12-30T11:00:00+00:00",
+      "title_so": "Saddex siyaabood oo loo yaqaan 'crypto' ayaa sii qotomin kara xiriirka ay la leedahay Wall Street sanadka 2027"
     },
     {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Economy",
-      "published": "2026-12-30T10:47:35+00:00"
+      "published": "2026-12-30T10:47:35+00:00",
+      "title_so": "Google ayaa sheegtay in koodhka AI ee cidhiidhiga ah laga xaday jabsiga kirismaska"
     },
     {
       "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play",
       "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "Crypto",
-      "published": "2026-12-30T10:25:56+00:00"
+      "published": "2026-12-30T10:25:56+00:00",
+      "title_so": "Iibsada Bitcoin ee Coinbase, Binance oo diiradda saaraya sida $ 50K jabinta uu ku sii jiro ciyaarta"
     },
     {
       "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
       "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-30T10:15:47+00:00"
+      "published": "2026-12-30T10:15:47+00:00",
+      "title_so": "Kuuriyada Koonfureed ayaa xannibtay $11.3 bilyan ee Naver ee la wareegidda sarrifka crypto waalidka Upbit"
     },
     {
       "title": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
       "url": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-30T10:14:59+00:00"
+      "published": "2026-12-30T10:14:59+00:00",
+      "title_so": "Venice's AI token, VVV, waxay kordhisaa faa'iidooyinka bisha Diseembar ilaa 60% iyada oo dib u soo celinta iibka iibka AI"
     },
     {
       "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
       "url": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
       "source": "CoinDesk",
       "category": "Crypto",
-      "published": "2026-12-30T09:18:02+00:00"
+      "published": "2026-12-30T09:18:02+00:00",
+      "title_so": "Isticmaalaha GitHub wuxuu waydiiyaa XRP Ledger Foundation inay caddeeyaan sharciyada ansaxayaasha la aamini karo"
     },
     {
       "title": "India's biggest corporate feuds that went public in 2026",
@@ -531,14 +558,6 @@
       "category": "Economy",
       "published": "2026-12-29T16:18:28+00:00",
       "title_so": "Tafaariiqda qiimo dhimista Poundstretcher oo qarka u saaran maamulka"
-    },
-    {
-      "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-      "url": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
-      "source": "Decrypt",
-      "category": "Crypto",
-      "published": "2026-12-29T12:01:46+00:00",
-      "title_so": "Sannadka Siyaasadda Crypto 2026: Sharciga caddayntu wuu istaagayaa sida Washington Braces for Change"
     }
   ]
 }
